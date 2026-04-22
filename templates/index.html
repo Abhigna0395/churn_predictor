@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Churn Predictor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body class="page-fade">
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <div class="layout">
+    <aside class="sidebar glass-card">
+      <h2 class="brand">ChurnAI</h2>
+      <nav>
+        <a href="{{ url_for('index') }}" class="nav-item active">Home</a>
+        <a href="{{ url_for('predict_page') }}" class="nav-item">Predict</a>
+        <a href="{{ url_for('dashboard') }}" class="nav-item">Dashboard</a>
+      </nav>
+      <button id="themeToggle" class="toggle-btn" aria-label="Toggle dark mode">Toggle Theme</button>
+    </aside>
+
+    <main class="content">
+      <section class="hero glass-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Customer Retention Intelligence</p>
+          <h1>Customer Churn Predictor</h1>
+          <p class="tagline">Predict. Retain. Grow.</p>
+          <p class="hero-text">
+            Forecast churn risk with machine learning, understand key drivers, and
+            act early with smarter retention strategy.
+          </p>
+          <a href="{{ url_for('predict_page') }}" class="cta-btn">Try Prediction</a>
+        </div>
+
+        <div class="hero-illustration">
+          <svg viewBox="0 0 450 320" role="img" aria-label="Customer analytics illustration">
+            <defs>
+              <linearGradient id="gradA" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#8ec5fc"/>
+                <stop offset="100%" stop-color="#e0c3fc"/>
+              </linearGradient>
+              <linearGradient id="gradB" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#f6d365"/>
+                <stop offset="100%" stop-color="#fda085"/>
+              </linearGradient>
+            </defs>
+            <rect x="40" y="30" width="360" height="230" rx="26" fill="url(#gradA)" opacity="0.22"/>
+            <rect x="70" y="60" width="300" height="170" rx="16" fill="#ffffff" opacity="0.88"/>
+            <polyline points="95,190 145,150 195,165 245,120 295,130 345,95" fill="none" stroke="#6d7cff" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="145" cy="150" r="7" fill="#6d7cff"/>
+            <circle cx="245" cy="120" r="7" fill="#6d7cff"/>
+            <circle cx="345" cy="95" r="7" fill="#6d7cff"/>
+            <rect x="90" y="215" width="75" height="12" rx="6" fill="#ffd3a5"/>
+            <rect x="175" y="215" width="90" height="12" rx="6" fill="#c4b5fd"/>
+            <rect x="275" y="215" width="60" height="12" rx="6" fill="#a5f3fc"/>
+            <circle cx="385" cy="245" r="30" fill="url(#gradB)" opacity="0.75"/>
+          </svg>
+        </div>
+      </section>
+
+      <section class="cards-grid">
+        <article class="glass-card stat-card">
+          <h3>Multi-Model ML</h3>
+          <p>Compares Logistic Regression and Random Forest, then deploys the top performer.</p>
+        </article>
+        <article class="glass-card stat-card">
+          <h3>Actionable Probability</h3>
+          <p>Returns churn risk percentage so teams can prioritize high-risk customers.</p>
+        </article>
+        <article class="glass-card stat-card">
+          <h3>Live Dashboard</h3>
+          <p>Visualize churn distribution, feature impact, and charge-based trends in seconds.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

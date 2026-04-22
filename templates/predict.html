@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Predict Churn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body class="page-fade">
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <div class="layout">
+    <aside class="sidebar glass-card">
+      <h2 class="brand">ChurnAI</h2>
+      <nav>
+        <a href="{{ url_for('index') }}" class="nav-item">Home</a>
+        <a href="{{ url_for('predict_page') }}" class="nav-item active">Predict</a>
+        <a href="{{ url_for('dashboard') }}" class="nav-item">Dashboard</a>
+      </nav>
+      <button id="themeToggle" class="toggle-btn" aria-label="Toggle dark mode">Toggle Theme</button>
+    </aside>
+
+    <main class="content">
+      <section class="glass-card page-header">
+        <h1>Prediction Studio</h1>
+        <p>Fill in customer details to estimate churn risk instantly.</p>
+      </section>
+
+      <section class="form-and-result">
+        <form id="predictForm" class="glass-card form-card" method="post" action="{{ url_for('predict_page') }}">
+          <div class="form-grid">
+            <label>
+              Tenure (months): <span id="tenureValue">24</span>
+              <input type="range" name="tenure" min="1" max="72" value="24" id="tenureSlider" />
+            </label>
+
+            <label>
+              Monthly Charges
+              <input type="number" step="0.01" min="0" name="monthly_charges" value="79.50" required />
+            </label>
+
+            <label>
+              Contract Type
+              <select name="contract" required>
+                <option>Month-to-month</option>
+                <option>One year</option>
+                <option>Two year</option>
+              </select>
+            </label>
+
+            <label>
+              Payment Method
+              <select name="payment_method" required>
+                <option>Electronic check</option>
+                <option>Mailed check</option>
+                <option>Bank transfer (automatic)</option>
+                <option>Credit card (automatic)</option>
+              </select>
+            </label>
+
+            <label>
+              Internet Service
+              <select name="internet_service" required>
+                <option>Fiber optic</option>
+                <option>DSL</option>
+                <option>No</option>
+              </select>
+            </label>
+
+            <label>
+              Paperless Billing
+              <select name="paperless_billing">
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </label>
+
+            <label>
+              Senior Citizen
+              <select name="senior_citizen">
+                <option>No</option>
+                <option>Yes</option>
+              </select>
+            </label>
+
+            <label>
+              Partner
+              <select name="partner">
+                <option>No</option>
+                <option>Yes</option>
+              </select>
+            </label>
+
+            <label>
+              Dependents
+              <select name="dependents">
+                <option>No</option>
+                <option>Yes</option>
+              </select>
+            </label>
+          </div>
+
+          <button type="submit" class="cta-btn">Predict Now</button>
+
+          <div id="loadingSpinner" class="spinner hidden"></div>
+          <div id="alertBox" class="alert hidden"></div>
+        </form>
+
+        <div id="resultCard" class="glass-card result-card hidden">
+          <h3>Prediction Result</h3>
+          <p id="resultText" class="result-text">Waiting for prediction...</p>
+          <p id="probText" class="prob-text"></p>
+          <p id="modelText" class="model-text"></p>
+          <button id="downloadReport" class="ghost-btn hidden" type="button">Download Report</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

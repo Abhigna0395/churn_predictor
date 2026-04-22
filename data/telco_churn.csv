@@ -1,0 +1,1801 @@
+tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,InternetService,PaperlessBilling,SeniorCitizen,Partner,Dependents,Churn
+7,59.44,442.74,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+56,82.92,4654.55,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+48,65.34,3138.14,Month-to-month,Mailed check,DSL,Yes,No,No,Yes,Yes
+32,83.37,2701.47,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+32,53.35,1697.17,Two year,Bank transfer (automatic),Fiber optic,No,No,No,Yes,No
+62,75.76,4678.41,One year,Mailed check,Fiber optic,Yes,Yes,No,No,No
+7,60.29,463.22,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+51,83.46,4311.57,Month-to-month,Electronic check,Fiber optic,No,No,No,Yes,No
+15,52.68,769.43,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+7,65.06,452.02,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+38,44.47,1721.33,One year,Credit card (automatic),DSL,Yes,No,Yes,No,No
+71,64.98,4611.08,Two year,Electronic check,DSL,No,No,No,Yes,No
+53,49.8,2657.04,Two year,Electronic check,DSL,No,No,No,Yes,Yes
+55,67.96,3761.32,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+52,61.24,3167.71,Two year,Credit card (automatic),Fiber optic,No,Yes,Yes,No,No
+57,61.78,3534.2,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+37,67.65,2502.86,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+10,56.42,527.73,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,Yes
+61,78.98,4787.85,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+33,65.58,2144.64,Month-to-month,Mailed check,Fiber optic,No,No,No,No,No
+37,68.36,2557.15,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,Yes,Yes
+27,50.2,1384.12,Two year,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+14,34.49,505.37,One year,Mailed check,DSL,No,No,No,No,Yes
+67,76.08,5110.36,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,No
+57,72.88,,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,No
+47,75.35,3549.57,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+29,64.05,1869.55,Month-to-month,Credit card (automatic),DSL,No,No,No,No,No
+60,69.53,4186.23,Two year,Electronic check,DSL,Yes,No,Yes,No,No
+40,56.25,2207.89,One year,Mailed check,Fiber optic,Yes,No,No,No,No
+32,44.26,1392.76,One year,Credit card (automatic),DSL,Yes,No,No,Yes,No
+33,67.04,2181.48,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+17,61.43,1077.45,Month-to-month,Electronic check,Fiber optic,No,No,No,No,No
+7,56.31,443.83,Month-to-month,Mailed check,DSL,Yes,No,No,No,Yes
+40,54.24,2104.64,One year,Electronic check,DSL,Yes,No,Yes,Yes,Yes
+64,68.78,4448.56,One year,Electronic check,DSL,No,No,No,No,No
+5,69.51,350.13,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+62,64.77,4045.88,Two year,Electronic check,DSL,Yes,No,Yes,No,Yes
+60,75.53,4546.92,Month-to-month,Mailed check,DSL,Yes,Yes,Yes,No,Yes
+20,51.92,1081.52,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+46,75.37,3473.24,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+12,52.86,593.47,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+55,72.58,3988.76,Two year,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+51,53.92,2765.51,Month-to-month,Electronic check,No,No,No,No,No,No
+26,57.63,1491.9,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,Yes
+5,71.08,375.12,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+70,84.22,5893.27,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+33,18.0,576.13,One year,Electronic check,No,No,No,No,Yes,No
+65,74.29,4796.54,Two year,Electronic check,Fiber optic,No,No,Yes,Yes,No
+49,44.88,2187.3,Two year,Mailed check,DSL,Yes,No,No,No,No
+57,83.98,4792.73,Month-to-month,Electronic check,Fiber optic,No,Yes,No,No,Yes
+55,82.49,4477.99,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+15,52.56,765.04,Month-to-month,Bank transfer (automatic),DSL,No,No,No,Yes,Yes
+27,73.74,1931.09,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+34,66.79,2252.18,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+36,63.0,2303.9,Two year,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+4,27.56,74.64,Two year,Credit card (automatic),DSL,Yes,No,Yes,No,Yes
+40,54.77,2211.71,One year,Credit card (automatic),DSL,Yes,No,No,No,Yes
+12,39.87,563.87,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,Yes
+54,94.67,5155.94,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+50,62.08,3108.24,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,No
+67,59.07,3983.53,Month-to-month,,No,Yes,No,Yes,No,No
+54,72.89,3894.79,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+27,68.77,1809.56,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+70,79.58,5571.5,Month-to-month,Electronic check,DSL,Yes,No,No,Yes,Yes
+30,49.33,,Two year,Electronic check,Fiber optic,No,No,Yes,No,Yes
+24,65.67,1608.8,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,Yes,Yes
+66,61.56,4045.99,Two year,Mailed check,DSL,Yes,No,Yes,No,No
+27,70.37,1905.86,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+6,49.9,304.16,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,Yes,Yes
+34,66.12,2244.08,Month-to-month,Credit card (automatic),DSL,No,No,No,Yes,Yes
+58,88.05,5104.91,Month-to-month,Electronic check,Fiber optic,No,No,No,No,No
+14,47.47,638.9,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,Yes
+34,67.72,2310.74,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+10,46.35,469.34,Two year,Electronic check,Fiber optic,No,No,Yes,No,Yes
+50,75.62,3767.81,Month-to-month,Bank transfer (automatic),DSL,Yes,Yes,No,Yes,No
+35,57.45,2030.64,One year,Mailed check,Fiber optic,Yes,No,Yes,Yes,No
+24,63.29,1549.91,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+17,58.8,1020.0,Month-to-month,Mailed check,Fiber optic,No,No,No,No,Yes
+41,74.27,3013.92,Month-to-month,,DSL,Yes,No,Yes,No,Yes
+49,86.23,4228.1,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+68,49.81,3359.63,Two year,Electronic check,DSL,No,No,Yes,Yes,No
+32,37.23,1194.11,Two year,Electronic check,DSL,No,No,Yes,No,Yes
+12,32.62,364.23,One year,Bank transfer (automatic),DSL,No,No,No,No,Yes
+60,57.46,3485.87,Month-to-month,Mailed check,No,No,Yes,No,No,No
+46,67.48,3127.4,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+51,42.08,2180.52,Two year,Bank transfer (automatic),DSL,No,No,No,Yes,No
+8,43.23,377.43,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,Yes
+23,44.64,1018.7,Month-to-month,Mailed check,No,Yes,No,No,No,Yes
+56,70.42,3930.61,Month-to-month,Credit card (automatic),DSL,No,No,Yes,No,No
+60,45.63,2790.25,One year,Mailed check,No,Yes,No,Yes,Yes,No
+32,64.02,2043.83,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+58,52.89,3026.78,One year,Electronic check,DSL,No,No,Yes,No,No
+61,66.55,4090.02,One year,Bank transfer (automatic),DSL,Yes,Yes,Yes,No,No
+28,88.83,2491.58,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,No
+65,75.3,4939.51,Two year,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+21,34.22,725.9,Month-to-month,Bank transfer (automatic),No,No,No,Yes,No,No
+18,48.46,871.68,One year,Bank transfer (automatic),Fiber optic,No,No,Yes,No,Yes
+50,66.34,3362.65,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,No
+46,70.61,3202.01,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+11,66.17,710.31,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,Yes,No
+60,74.74,4457.6,Month-to-month,Credit card (automatic),DSL,Yes,Yes,No,No,Yes
+15,29.16,371.54,Month-to-month,Mailed check,No,Yes,No,No,No,Yes
+58,50.17,2935.96,Month-to-month,Electronic check,No,Yes,No,Yes,No,No
+1,51.12,34.39,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+58,60.56,3539.87,One year,Electronic check,DSL,Yes,No,Yes,No,No
+57,86.3,4930.75,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,No
+57,52.17,2991.83,Two year,Electronic check,DSL,No,No,Yes,No,No
+48,88.4,4229.56,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+34,61.02,2051.67,One year,Electronic check,Fiber optic,No,No,Yes,Yes,No
+51,58.92,3007.75,Month-to-month,Electronic check,No,Yes,No,Yes,No,No
+20,31.46,656.81,One year,Electronic check,DSL,Yes,No,No,No,Yes
+57,61.74,3517.89,One year,Credit card (automatic),Fiber optic,No,No,No,No,No
+41,64.26,2613.76,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+34,60.78,2030.46,Two year,Electronic check,Fiber optic,No,No,Yes,No,No
+37,88.93,3296.65,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+41,81.46,3323.43,Month-to-month,Mailed check,Fiber optic,Yes,Yes,Yes,No,Yes
+3,45.68,134.89,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+11,23.72,253.76,Two year,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+18,69.78,1242.73,Month-to-month,Mailed check,Fiber optic,No,No,Yes,Yes,Yes
+9,44.25,407.05,Month-to-month,Credit card (automatic),DSL,No,No,No,No,Yes
+32,75.65,2437.44,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+49,35.61,1804.02,One year,Bank transfer (automatic),No,Yes,No,Yes,No,Yes
+48,60.23,2913.86,Two year,Electronic check,DSL,No,No,Yes,No,No
+34,46.29,1621.68,Month-to-month,Credit card (automatic),No,No,No,No,No,No
+62,69.73,4298.73,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+41,70.84,2856.53,Month-to-month,Bank transfer (automatic),DSL,Yes,Yes,Yes,Yes,No
+6,37.83,226.54,Two year,Mailed check,DSL,Yes,No,No,No,No
+56,84.85,4777.26,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,No
+42,71.93,3042.01,One year,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+46,86.6,4019.75,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,No
+41,70.03,2795.05,One year,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+40,65.9,2673.64,One year,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+7,,409.77,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+41,56.99,2290.24,Two year,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+58,,4380.78,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+22,49.64,1097.25,One year,Bank transfer (automatic),Fiber optic,Yes,Yes,No,No,Yes
+44,81.82,3611.32,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+3,48.77,176.28,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+26,60.42,1583.83,Month-to-month,Mailed check,Fiber optic,No,No,No,No,Yes
+32,73.4,2304.68,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+71,94.08,6675.31,Month-to-month,Credit card (automatic),Fiber optic,Yes,Yes,Yes,No,Yes
+16,62.28,947.96,One year,Mailed check,Fiber optic,No,No,No,No,Yes
+20,40.82,835.89,One year,Mailed check,DSL,No,No,No,No,No
+30,63.22,1938.43,One year,Electronic check,Fiber optic,No,No,No,No,Yes
+72,92.69,6636.66,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,No
+62,47.66,2934.56,Month-to-month,Bank transfer (automatic),No,Yes,No,Yes,No,No
+3,34.88,78.18,Month-to-month,Electronic check,No,No,Yes,No,No,Yes
+17,54.7,916.3,One year,Electronic check,Fiber optic,Yes,Yes,Yes,No,Yes
+60,63.99,3851.56,Two year,Bank transfer (automatic),Fiber optic,No,No,No,Yes,No
+5,55.43,263.87,Month-to-month,Mailed check,Fiber optic,No,Yes,No,Yes,Yes
+62,63.34,3946.45,One year,Mailed check,DSL,Yes,No,Yes,Yes,No
+21,66.84,1435.62,Month-to-month,Mailed check,DSL,Yes,Yes,Yes,Yes,No
+67,96.75,6515.06,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+22,80.42,1735.63,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+32,81.27,2642.15,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,Yes,Yes
+48,39.82,1955.57,One year,Credit card (automatic),DSL,No,No,Yes,No,No
+10,18.0,226.58,Two year,Bank transfer (automatic),No,Yes,No,Yes,Yes,No
+41,64.1,2623.4,Month-to-month,Mailed check,Fiber optic,No,No,Yes,No,Yes
+37,68.44,2509.78,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,No
+57,64.99,3674.99,One year,Mailed check,Fiber optic,No,No,No,No,No
+72,59.96,4284.42,Two year,Mailed check,DSL,Yes,No,No,No,No
+48,36.8,1766.77,One year,Mailed check,No,No,Yes,Yes,No,No
+30,72.3,2194.3,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+30,52.59,1616.84,One year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+31,54.4,1671.73,Month-to-month,Mailed check,DSL,Yes,No,No,No,Yes
+59,65.56,3866.75,Two year,Electronic check,Fiber optic,No,No,No,No,No
+24,65.99,1580.69,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,Yes
+13,49.2,620.51,One year,Mailed check,Fiber optic,No,No,No,No,No
+25,50.0,1272.07,Month-to-month,Credit card (automatic),DSL,No,No,Yes,Yes,No
+2,44.51,99.91,Month-to-month,Electronic check,Fiber optic,No,No,Yes,Yes,Yes
+8,52.82,426.78,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,No
+7,45.23,327.39,One year,Mailed check,Fiber optic,No,Yes,No,No,Yes
+56,74.82,4208.12,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+53,57.06,3042.24,Two year,Electronic check,Fiber optic,Yes,No,No,Yes,No
+51,44.82,2260.43,Two year,Electronic check,DSL,Yes,No,Yes,No,No
+34,70.53,2425.0,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+52,78.47,4087.94,Month-to-month,Electronic check,Fiber optic,No,No,No,No,No
+12,59.15,696.73,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,Yes,Yes
+65,78.36,5100.7,One year,Mailed check,Fiber optic,Yes,No,No,Yes,No
+37,63.17,2347.67,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+68,70.43,4821.83,Month-to-month,Electronic check,No,No,No,No,No,No
+11,38.22,389.07,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+36,43.17,1593.83,Two year,Mailed check,DSL,No,No,Yes,No,No
+51,49.99,2550.39,Two year,Electronic check,DSL,No,No,No,No,No
+36,22.02,777.42,Two year,Mailed check,No,No,Yes,No,No,Yes
+33,58.92,1928.31,One year,Electronic check,Fiber optic,No,No,No,No,Yes
+12,58.02,666.17,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+28,56.68,1534.78,One year,Credit card (automatic),Fiber optic,No,No,No,Yes,Yes
+18,64.41,1179.64,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+22,40.33,946.77,Month-to-month,Electronic check,DSL,No,No,No,Yes,No
+50,65.45,3223.8,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+46,73.05,3331.8,One year,Credit card (automatic),Fiber optic,No,No,Yes,Yes,No
+44,68.77,3048.52,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,No
+27,66.39,1791.24,Month-to-month,Bank transfer (automatic),DSL,Yes,Yes,No,No,Yes
+70,82.4,5792.98,One year,Credit card (automatic),Fiber optic,No,No,No,Yes,No
+7,39.65,274.5,Month-to-month,Electronic check,DSL,Yes,No,No,Yes,Yes
+25,77.02,1908.17,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+9,40.94,361.65,Two year,Electronic check,DSL,Yes,No,No,Yes,Yes
+25,40.8,,Two year,Bank transfer (automatic),DSL,Yes,Yes,Yes,No,No
+70,95.28,6634.98,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,No
+27,39.83,1103.81,Month-to-month,Mailed check,No,No,No,No,Yes,Yes
+66,77.54,5153.62,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+36,66.49,,One year,Electronic check,Fiber optic,Yes,No,No,No,No
+51,57.63,2952.4,Two year,Credit card (automatic),Fiber optic,No,No,No,Yes,Yes
+33,78.34,2517.54,Month-to-month,Mailed check,Fiber optic,No,No,No,Yes,Yes
+20,63.29,1246.7,One year,Bank transfer (automatic),Fiber optic,Yes,Yes,Yes,No,Yes
+56,78.11,4414.04,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+70,101.51,7154.72,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+19,57.69,1136.93,Two year,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+57,81.68,4648.81,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+19,51.14,932.42,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,No
+52,87.5,4548.86,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+57,61.46,3503.92,One year,Mailed check,DSL,Yes,Yes,Yes,No,No
+33,21.84,767.81,Two year,Bank transfer (automatic),No,No,No,No,Yes,Yes
+54,55.02,2977.93,Two year,Mailed check,DSL,Yes,No,Yes,No,No
+20,63.61,1272.6,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+6,45.8,277.03,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+7,35.08,257.59,One year,Credit card (automatic),DSL,No,No,No,No,Yes
+33,50.92,1699.04,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+65,66.79,4319.73,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+10,40.37,371.98,One year,Credit card (automatic),Fiber optic,No,Yes,Yes,No,Yes
+33,52.96,,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+51,72.01,3623.18,Two year,Electronic check,Fiber optic,Yes,Yes,Yes,No,Yes
+15,53.42,850.37,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+52,82.85,4250.86,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,No
+23,58.95,1338.42,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,No,Yes
+59,70.61,4195.44,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+42,69.16,2904.68,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+40,52.69,2068.0,One year,Mailed check,DSL,Yes,No,Yes,No,Yes
+13,54.29,718.51,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+34,64.59,2198.09,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+62,52.89,3272.49,Month-to-month,Electronic check,No,No,No,Yes,No,Yes
+2,49.29,79.86,Month-to-month,Bank transfer (automatic),Fiber optic,No,Yes,Yes,Yes,Yes
+55,68.21,3750.52,One year,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+36,29.11,1030.64,Two year,Bank transfer (automatic),No,Yes,No,No,No,Yes
+52,66.74,3543.57,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,No
+48,63.27,3029.87,Month-to-month,Electronic check,DSL,Yes,No,No,No,No
+32,78.82,2510.98,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+23,85.93,1960.18,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+46,48.27,2273.77,One year,Electronic check,DSL,No,No,Yes,No,No
+11,61.43,626.59,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,Yes
+43,59.48,2568.33,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+7,36.61,249.09,Two year,Credit card (automatic),DSL,No,No,Yes,Yes,Yes
+47,69.9,3242.53,Two year,Electronic check,Fiber optic,Yes,No,Yes,Yes,No
+46,86.53,3956.01,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,No
+7,67.81,484.17,Month-to-month,Mailed check,Fiber optic,No,No,No,No,Yes
+55,70.19,3834.3,One year,Electronic check,Fiber optic,Yes,No,Yes,Yes,No
+30,45.19,1363.35,Two year,Credit card (automatic),DSL,Yes,Yes,Yes,No,Yes
+57,82.41,4749.2,Month-to-month,Credit card (automatic),DSL,No,Yes,Yes,No,Yes
+3,51.65,160.06,Two year,Credit card (automatic),Fiber optic,Yes,Yes,No,No,Yes
+13,49.03,593.85,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+36,49.43,1754.04,Two year,Bank transfer (automatic),DSL,Yes,No,No,No,Yes
+14,59.31,821.78,Month-to-month,Electronic check,Fiber optic,No,No,Yes,Yes,Yes
+24,64.19,1529.97,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,Yes
+48,55.05,2646.92,Month-to-month,Mailed check,No,Yes,No,Yes,No,Yes
+11,42.51,476.95,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+49,80.16,3979.9,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+8,38.86,310.8,Month-to-month,Electronic check,No,Yes,Yes,No,Yes,No
+13,64.53,804.33,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+43,40.8,1789.15,One year,Credit card (automatic),No,Yes,No,No,Yes,No
+58,83.08,4856.29,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,No
+13,43.33,570.31,One year,Credit card (automatic),DSL,Yes,No,No,Yes,No
+22,23.54,510.43,Two year,Electronic check,No,Yes,No,Yes,No,No
+67,80.54,5414.71,Month-to-month,Bank transfer (automatic),DSL,No,No,No,Yes,No
+72,106.86,7687.33,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+42,63.39,2600.73,Two year,Mailed check,Fiber optic,No,No,No,Yes,No
+33,49.59,1653.28,Two year,Electronic check,DSL,Yes,Yes,No,No,No
+25,61.85,1572.9,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+45,60.79,2778.61,Two year,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+43,65.96,2814.4,Month-to-month,Electronic check,DSL,No,Yes,Yes,No,No
+22,66.39,1467.39,Month-to-month,Mailed check,DSL,No,No,No,No,No
+2,44.41,96.25,One year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+11,68.38,754.74,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+70,74.24,5200.59,One year,Credit card (automatic),Fiber optic,No,No,Yes,No,Yes
+31,66.07,2049.21,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,Yes,Yes
+35,58.12,2040.56,One year,Credit card (automatic),Fiber optic,No,No,No,Yes,Yes
+34,73.02,2504.88,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+57,85.62,4916.69,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+5,59.3,273.8,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,Yes,Yes
+6,40.07,235.24,Month-to-month,Credit card (automatic),DSL,No,No,No,No,Yes
+20,61.33,1213.84,One year,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+36,49.24,1755.7,Month-to-month,Electronic check,No,No,No,No,Yes,Yes
+49,,2943.77,Month-to-month,Electronic check,No,No,Yes,Yes,No,No
+36,65.62,2363.11,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,Yes,Yes
+32,45.19,1460.32,Month-to-month,Electronic check,No,Yes,No,Yes,Yes,No
+68,65.32,4437.2,Two year,Electronic check,DSL,Yes,No,Yes,No,Yes
+12,62.94,754.95,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+42,45.68,1931.13,Two year,Mailed check,DSL,No,No,Yes,Yes,No
+40,73.45,2980.17,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,No
+35,41.98,1456.84,One year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+59,75.31,4408.42,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,No
+20,62.85,1254.37,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,Yes,Yes
+69,73.09,5100.04,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+24,21.98,492.76,Two year,Mailed check,No,No,No,Yes,No,Yes
+40,67.64,2724.91,Two year,Bank transfer (automatic),Fiber optic,No,Yes,Yes,Yes,No
+38,73.01,2809.02,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,No
+62,86.88,5315.63,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+32,44.81,1446.21,One year,Electronic check,DSL,Yes,No,No,No,No
+21,52.47,1119.95,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,Yes
+2,32.33,56.65,One year,Electronic check,DSL,Yes,No,No,No,Yes
+27,58.97,1572.83,One year,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+60,91.52,5473.19,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+1,45.87,36.02,Two year,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+65,70.91,4600.01,One year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+40,69.26,2755.88,Month-to-month,Electronic check,DSL,No,No,No,Yes,No
+11,58.62,634.45,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,Yes
+22,47.99,1091.57,One year,Bank transfer (automatic),Fiber optic,No,No,No,Yes,No
+40,73.34,2897.35,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+23,73.31,1633.7,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+8,50.66,441.49,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,Yes
+48,54.25,2598.17,One year,Electronic check,DSL,No,No,Yes,No,No
+49,52.4,2555.73,Two year,Credit card (automatic),DSL,Yes,No,Yes,Yes,No
+9,42.32,377.55,One year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+21,41.57,879.33,Month-to-month,Bank transfer (automatic),No,Yes,No,No,Yes,Yes
+18,65.58,1164.64,Month-to-month,Electronic check,Fiber optic,No,Yes,No,No,Yes
+48,70.45,3396.54,Month-to-month,,Fiber optic,Yes,No,No,Yes,Yes
+53,88.01,4635.83,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+53,52.11,2752.67,One year,Electronic check,DSL,No,No,Yes,No,No
+68,70.27,4711.76,One year,Electronic check,DSL,Yes,No,Yes,No,No
+56,79.09,4464.21,Month-to-month,Electronic check,DSL,Yes,Yes,No,Yes,No
+24,52.21,1247.85,Month-to-month,Mailed check,DSL,No,No,No,Yes,No
+8,70.74,586.01,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+45,51.98,2353.35,Two year,Mailed check,DSL,Yes,No,No,No,Yes
+66,65.68,4351.5,One year,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+71,92.12,6540.38,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+17,56.75,976.42,Two year,Electronic check,Fiber optic,No,No,No,No,No
+18,60.32,1056.93,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+3,60.41,146.11,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+11,28.03,305.25,Two year,Bank transfer (automatic),DSL,Yes,No,Yes,No,Yes
+40,48.86,1934.02,Month-to-month,Mailed check,No,No,No,Yes,No,No
+40,61.01,2483.05,Month-to-month,Credit card (automatic),DSL,No,Yes,No,Yes,No
+27,60.33,1640.16,One year,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+23,50.75,1145.72,Month-to-month,Electronic check,DSL,No,No,Yes,No,Yes
+60,62.38,3734.43,One year,Electronic check,DSL,Yes,No,Yes,Yes,No
+34,64.3,2190.04,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+59,61.09,3602.3,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+70,95.25,6675.39,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+23,54.17,1247.94,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+15,68.37,983.9,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+69,101.4,6932.15,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+46,50.21,2298.67,Two year,Mailed check,DSL,Yes,No,Yes,Yes,No
+21,73.75,1565.5,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+45,81.1,3638.83,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+38,87.7,3369.52,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,Yes,No
+66,83.46,5507.13,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,Yes,No
+19,58.36,1149.57,Month-to-month,Credit card (automatic),Fiber optic,Yes,Yes,No,No,Yes
+72,79.92,5788.84,One year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+68,88.85,6073.19,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+14,51.51,685.03,Two year,Credit card (automatic),Fiber optic,No,Yes,Yes,No,Yes
+12,32.81,394.21,Two year,Electronic check,DSL,Yes,No,No,No,Yes
+39,76.02,3001.6,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+4,54.13,224.68,Month-to-month,Electronic check,DSL,No,Yes,No,Yes,Yes
+22,55.89,1246.13,Month-to-month,Bank transfer (automatic),DSL,No,Yes,No,Yes,Yes
+32,78.16,2459.43,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+70,89.4,6315.25,Month-to-month,,Fiber optic,Yes,No,No,No,No
+72,54.92,3930.14,Two year,Mailed check,No,Yes,Yes,Yes,No,No
+11,57.52,572.91,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+65,51.05,3307.78,Two year,Electronic check,DSL,No,No,Yes,No,No
+7,57.1,326.3,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+54,73.91,3958.51,Two year,Electronic check,Fiber optic,Yes,No,No,No,No
+61,76.32,,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+65,57.78,3744.2,Month-to-month,Mailed check,No,No,No,No,No,No
+17,58.83,957.35,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+65,59.19,3847.85,Two year,Credit card (automatic),DSL,No,No,Yes,No,No
+9,40.77,340.03,One year,Mailed check,DSL,Yes,No,Yes,No,No
+38,55.72,2143.16,Two year,Mailed check,Fiber optic,No,No,Yes,No,Yes
+34,73.97,2488.14,Month-to-month,Mailed check,Fiber optic,No,No,Yes,Yes,No
+23,51.39,1190.2,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+2,58.35,82.29,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,Yes
+56,67.25,3843.9,Month-to-month,Mailed check,DSL,No,No,Yes,No,Yes
+25,51.96,1314.23,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+48,95.68,4588.43,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,Yes
+30,66.97,2000.35,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,Yes
+27,44.34,1180.55,One year,Bank transfer (automatic),DSL,Yes,Yes,Yes,Yes,No
+64,84.52,5386.31,Month-to-month,Credit card (automatic),DSL,No,No,Yes,No,No
+7,48.55,316.22,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,Yes
+54,85.48,4666.09,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+54,73.18,3935.38,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,No
+28,44.28,1175.96,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+19,55.13,,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+1,56.51,84.34,Month-to-month,Electronic check,Fiber optic,No,Yes,No,No,Yes
+68,75.33,5114.9,Month-to-month,Electronic check,DSL,No,No,No,No,No
+69,81.27,5603.63,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+18,51.14,955.55,One year,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+3,31.11,70.01,Two year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+9,40.94,387.44,Two year,Electronic check,DSL,Yes,No,Yes,No,Yes
+5,60.56,282.76,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+60,73.75,4442.19,Month-to-month,Mailed check,DSL,No,Yes,No,Yes,No
+65,91.14,5912.19,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+12,34.42,405.74,One year,Credit card (automatic),No,Yes,No,Yes,No,No
+54,86.34,4686.75,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+13,50.76,682.36,One year,Credit card (automatic),Fiber optic,Yes,No,No,Yes,Yes
+27,57.2,1539.33,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,No
+44,67.7,2964.49,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+52,68.6,3615.06,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,No
+63,75.7,4786.76,Month-to-month,Electronic check,DSL,Yes,No,No,No,No
+4,62.47,238.13,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+15,56.86,833.26,Month-to-month,Mailed check,DSL,Yes,No,Yes,Yes,Yes
+21,19.54,441.06,One year,Electronic check,No,No,No,No,No,Yes
+23,55.86,1288.31,Month-to-month,Electronic check,DSL,Yes,Yes,No,No,Yes
+72,87.08,6264.56,Month-to-month,Credit card (automatic),DSL,Yes,Yes,Yes,Yes,No
+56,76.92,4310.77,One year,Electronic check,Fiber optic,No,No,No,No,No
+24,47.66,1153.9,One year,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+70,80.96,5665.66,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,No
+36,35.27,1305.83,Two year,Bank transfer (automatic),DSL,Yes,No,No,No,No
+37,38.3,1454.98,Two year,Bank transfer (automatic),DSL,Yes,No,No,No,Yes
+32,45.87,1483.71,One year,Electronic check,DSL,Yes,No,No,No,No
+11,59.76,698.6,One year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+68,69.43,4721.34,Month-to-month,Electronic check,DSL,No,No,No,No,No
+2,39.5,99.72,Two year,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+13,67.07,902.0,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+17,,827.4,Two year,Electronic check,Fiber optic,No,No,Yes,No,Yes
+21,52.74,,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+10,42.92,448.11,Month-to-month,Bank transfer (automatic),No,No,No,No,Yes,No
+2,55.81,170.33,Month-to-month,Mailed check,Fiber optic,No,No,No,No,Yes
+49,53.23,2592.15,One year,Bank transfer (automatic),DSL,No,No,No,No,No
+70,59.59,4166.6,One year,Electronic check,DSL,No,No,Yes,No,No
+9,50.19,445.27,Month-to-month,Bank transfer (automatic),DSL,No,No,No,No,Yes
+22,30.81,666.77,One year,Electronic check,No,No,No,No,Yes,Yes
+37,73.13,2646.22,Two year,Electronic check,Fiber optic,Yes,Yes,Yes,No,No
+67,86.58,5841.87,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+50,90.1,4474.46,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+56,89.5,5016.99,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+42,59.75,2466.73,One year,Mailed check,DSL,Yes,No,No,No,No
+31,64.4,2014.98,Month-to-month,Electronic check,DSL,Yes,Yes,Yes,No,Yes
+15,49.13,713.35,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+63,94.96,5948.67,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,No
+58,66.83,3881.86,One year,Electronic check,DSL,Yes,No,Yes,No,No
+2,53.79,86.57,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,Yes,Yes
+52,85.59,4433.52,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+7,33.01,236.21,One year,Mailed check,DSL,No,No,Yes,No,No
+54,60.54,3293.21,Month-to-month,Credit card (automatic),DSL,Yes,Yes,No,Yes,Yes
+60,60.83,3625.39,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+10,41.13,381.61,Two year,Electronic check,Fiber optic,No,No,Yes,No,No
+32,38.29,1226.1,Two year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+9,47.93,447.59,Two year,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+41,74.59,3102.07,Month-to-month,Credit card (automatic),Fiber optic,Yes,Yes,No,No,Yes
+67,62.14,4131.39,One year,,DSL,Yes,No,No,No,No
+6,28.93,164.03,Two year,Bank transfer (automatic),DSL,No,Yes,Yes,No,No
+29,81.28,2392.35,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+71,76.3,5476.53,Month-to-month,Electronic check,DSL,Yes,No,No,No,No
+22,59.11,1270.73,Two year,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+10,53.67,514.58,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,Yes
+36,39.62,1437.74,One year,Electronic check,No,Yes,No,No,Yes,No
+37,52.25,1915.97,Two year,Credit card (automatic),DSL,Yes,No,Yes,No,No
+48,56.4,2684.39,One year,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+23,43.67,1011.8,Month-to-month,Bank transfer (automatic),DSL,No,No,No,No,Yes
+69,77.66,5404.99,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,No
+38,64.98,2429.97,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,Yes,Yes
+21,54.67,1192.94,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+70,75.07,5237.98,One year,Electronic check,Fiber optic,Yes,No,Yes,Yes,No
+67,67.5,4532.57,Two year,Bank transfer (automatic),DSL,Yes,No,No,No,No
+36,72.78,2667.87,Month-to-month,Mailed check,Fiber optic,No,No,No,No,No
+2,21.88,53.51,Month-to-month,Electronic check,No,No,No,No,No,Yes
+43,60.1,2575.4,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+40,93.57,3764.4,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,Yes,No
+11,52.44,571.6,Month-to-month,Electronic check,DSL,No,No,Yes,No,Yes
+46,83.49,3856.21,Month-to-month,Electronic check,Fiber optic,No,No,No,No,No
+61,69.2,4215.09,One year,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+8,47.47,405.57,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+53,67.76,3549.53,One year,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+11,67.06,707.21,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+54,53.76,2860.56,One year,Electronic check,DSL,No,No,Yes,Yes,No
+31,67.51,2091.21,Month-to-month,,Fiber optic,No,No,No,No,No
+1,59.27,20.0,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+70,83.24,5805.75,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,Yes,No
+12,60.82,696.63,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+43,87.03,3786.65,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+14,53.72,722.38,Month-to-month,Electronic check,Fiber optic,No,No,No,Yes,Yes
+68,80.68,5447.57,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,No
+54,80.58,4358.8,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,No
+58,68.5,4023.66,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+32,72.23,2307.77,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+34,46.85,1591.58,Two year,Credit card (automatic),DSL,No,No,Yes,No,No
+46,45.29,2122.28,Two year,Bank transfer (automatic),DSL,Yes,No,No,No,Yes
+57,86.51,4957.64,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+61,72.21,4417.63,One year,Credit card (automatic),Fiber optic,Yes,Yes,No,No,No
+2,33.18,48.89,Two year,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+48,55.69,2686.71,One year,Electronic check,DSL,Yes,No,No,No,Yes
+8,25.52,163.33,Month-to-month,Mailed check,No,No,Yes,Yes,No,No
+21,40.38,829.27,Month-to-month,Credit card (automatic),No,Yes,No,No,No,Yes
+60,94.69,,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+19,76.18,1486.39,Month-to-month,Mailed check,Fiber optic,No,No,Yes,No,Yes
+58,73.16,4256.47,Two year,Electronic check,Fiber optic,Yes,Yes,No,No,No
+34,60.42,1996.24,Two year,Electronic check,Fiber optic,No,No,No,No,Yes
+17,71.04,1171.5,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+25,46.95,1153.4,One year,Bank transfer (automatic),DSL,Yes,Yes,No,Yes,No
+39,62.5,2432.4,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,Yes,No
+56,43.96,2424.19,Two year,Electronic check,No,No,No,Yes,Yes,No
+44,70.01,3072.85,Month-to-month,Electronic check,Fiber optic,No,No,Yes,Yes,No
+68,82.4,5655.99,Two year,Electronic check,Fiber optic,Yes,No,No,No,No
+63,65.07,4111.49,Two year,Electronic check,DSL,Yes,Yes,No,Yes,No
+55,62.39,3438.23,Month-to-month,Mailed check,DSL,No,No,No,Yes,No
+44,82.67,3607.04,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+21,51.25,,Two year,Bank transfer (automatic),DSL,No,Yes,No,Yes,No
+30,83.71,2474.57,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,Yes,Yes
+9,57.47,466.88,Month-to-month,Mailed check,Fiber optic,No,No,Yes,Yes,Yes
+27,38.38,1038.46,Two year,Electronic check,DSL,Yes,No,Yes,Yes,No
+67,78.75,5287.85,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+31,60.96,1860.71,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,No
+9,72.25,654.67,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+47,72.09,3432.18,Month-to-month,Credit card (automatic),DSL,No,Yes,Yes,No,No
+70,51.85,3687.99,Two year,Credit card (automatic),DSL,Yes,No,No,No,No
+63,92.1,5825.54,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+20,64.43,1283.26,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,Yes
+33,71.57,2384.04,Month-to-month,Mailed check,Fiber optic,No,No,Yes,No,Yes
+39,49.54,1972.76,Two year,Electronic check,DSL,Yes,No,No,No,No
+18,58.79,998.05,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+20,45.37,951.8,Two year,Electronic check,DSL,Yes,No,No,No,No
+18,47.1,831.49,One year,Electronic check,Fiber optic,No,No,Yes,Yes,Yes
+72,78.55,5639.43,Two year,Mailed check,Fiber optic,Yes,Yes,No,No,No
+54,52.11,2803.23,Two year,Bank transfer (automatic),DSL,Yes,No,Yes,Yes,No
+61,,3722.0,Two year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+59,59.39,3470.9,Two year,Bank transfer (automatic),DSL,Yes,Yes,No,No,Yes
+70,106.57,7451.25,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes,No,Yes
+8,41.33,346.38,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,No
+64,72.16,4624.52,Month-to-month,Mailed check,DSL,No,No,Yes,No,No
+5,49.91,260.99,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+35,47.98,1669.46,Two year,Electronic check,DSL,Yes,No,Yes,No,Yes
+43,52.57,2281.48,Two year,Electronic check,Fiber optic,No,No,No,No,No
+26,18.0,499.69,One year,Electronic check,No,No,No,Yes,No,Yes
+11,40.18,471.86,Month-to-month,Credit card (automatic),DSL,No,No,Yes,No,Yes
+14,62.29,884.83,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,Yes
+60,69.1,4174.4,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+23,55.35,1299.24,Month-to-month,Electronic check,DSL,Yes,No,No,Yes,No
+23,73.98,1781.78,Month-to-month,Credit card (automatic),DSL,Yes,Yes,Yes,Yes,Yes
+67,86.74,5848.42,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+11,63.5,695.89,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+66,66.58,4367.12,One year,Bank transfer (automatic),DSL,No,No,Yes,No,No
+67,92.74,6206.04,Month-to-month,Mailed check,Fiber optic,No,No,No,No,No
+44,55.31,2423.71,Two year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+12,31.62,394.78,One year,Electronic check,DSL,No,No,No,No,Yes
+12,71.21,833.56,Month-to-month,Mailed check,Fiber optic,Yes,Yes,Yes,Yes,Yes
+21,64.52,1390.77,Month-to-month,Electronic check,DSL,No,No,No,Yes,Yes
+42,65.33,2702.21,Month-to-month,Electronic check,DSL,Yes,Yes,Yes,No,No
+12,45.94,502.28,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+33,48.37,1592.07,Month-to-month,Credit card (automatic),No,Yes,No,Yes,No,Yes
+9,64.27,553.13,Month-to-month,Electronic check,Fiber optic,No,No,No,Yes,Yes
+39,30.63,1156.88,Two year,Mailed check,No,No,No,No,No,No
+2,24.82,30.53,Two year,Electronic check,DSL,No,Yes,Yes,No,Yes
+52,76.71,3965.96,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,Yes
+4,59.59,238.68,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,Yes,Yes
+15,73.82,1088.74,Month-to-month,Credit card (automatic),Fiber optic,No,Yes,No,No,Yes
+13,65.42,834.27,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+60,83.37,5001.83,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+4,18.0,102.43,One year,Mailed check,No,Yes,No,Yes,No,Yes
+31,68.63,2171.63,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+43,68.28,2940.28,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,No
+38,71.57,2726.29,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+50,49.18,2453.47,Month-to-month,Mailed check,No,No,No,Yes,No,No
+58,65.61,3819.91,Two year,Credit card (automatic),Fiber optic,No,No,Yes,Yes,No
+29,52.05,1521.1,One year,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+60,40.1,2445.5,Two year,Electronic check,DSL,No,No,No,No,No
+23,64.36,1423.65,Two year,Mailed check,Fiber optic,Yes,Yes,Yes,Yes,No
+71,80.42,5702.67,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,No
+37,78.89,2929.05,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+53,64.36,3410.06,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+64,71.38,4540.25,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,No
+58,62.97,3613.5,Two year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+62,99.34,6183.32,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,No
+39,61.82,,One year,Electronic check,Fiber optic,Yes,No,No,No,No
+4,62.33,196.67,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+36,78.34,2845.94,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+14,66.58,945.85,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+65,61.36,3985.04,One year,Electronic check,No,Yes,Yes,Yes,No,No
+18,40.38,699.42,One year,Electronic check,DSL,Yes,No,No,Yes,No
+17,63.09,1069.2,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+18,71.39,1321.46,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+47,64.55,2985.35,One year,Credit card (automatic),Fiber optic,No,No,Yes,Yes,Yes
+42,75.13,3108.63,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,No
+69,74.79,5141.73,Two year,Credit card (automatic),Fiber optic,No,Yes,Yes,No,No
+30,73.92,2216.84,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,Yes
+21,78.73,1638.37,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,Yes
+4,57.3,248.47,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,Yes
+1,41.66,74.33,Month-to-month,Bank transfer (automatic),No,Yes,Yes,Yes,No,No
+27,49.82,1353.59,Month-to-month,,Fiber optic,Yes,No,Yes,No,Yes
+67,80.79,5429.81,Month-to-month,,DSL,Yes,No,Yes,No,No
+38,61.87,2359.33,Two year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+65,85.54,5560.44,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,No
+8,55.26,403.26,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+7,68.71,450.15,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,Yes,No,Yes,Yes
+61,,4535.5,Month-to-month,Electronic check,DSL,No,No,Yes,No,Yes
+8,49.99,395.48,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+4,67.29,276.12,Month-to-month,Electronic check,Fiber optic,No,No,No,Yes,Yes
+30,31.67,906.73,One year,Electronic check,No,No,No,Yes,No,No
+67,92.91,6226.82,Month-to-month,Bank transfer (automatic),Fiber optic,No,Yes,No,Yes,No
+50,55.96,2771.86,Two year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+8,71.54,540.27,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+61,45.58,2761.63,Two year,Electronic check,No,No,Yes,No,No,No
+61,83.27,5046.06,Month-to-month,Mailed check,Fiber optic,No,No,No,No,No
+58,88.54,5153.63,Month-to-month,Mailed check,Fiber optic,No,No,Yes,No,No
+65,60.79,3946.59,Two year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+18,70.6,1295.28,One year,Bank transfer (automatic),Fiber optic,Yes,Yes,No,Yes,No
+71,89.54,6343.78,One year,Mailed check,Fiber optic,Yes,Yes,Yes,No,No
+24,38.05,900.94,Month-to-month,Mailed check,No,Yes,No,No,No,Yes
+58,75.08,4411.09,One year,Credit card (automatic),DSL,Yes,No,No,No,No
+42,35.29,1433.39,Two year,Bank transfer (automatic),DSL,No,Yes,Yes,No,No
+57,64.47,3713.56,One year,Mailed check,DSL,Yes,No,No,Yes,No
+46,60.02,2810.67,Month-to-month,Mailed check,DSL,No,No,No,Yes,Yes
+47,65.94,3122.3,One year,Electronic check,DSL,No,Yes,No,Yes,No
+45,56.77,2544.59,One year,Credit card (automatic),DSL,Yes,No,Yes,Yes,No
+57,64.39,3712.88,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+54,79.2,4267.2,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+10,48.22,,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,Yes
+60,55.67,3328.27,Two year,Bank transfer (automatic),DSL,Yes,No,No,No,No
+39,72.08,2793.94,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+24,52.79,1238.63,One year,Electronic check,Fiber optic,No,Yes,No,No,Yes
+38,78.22,3005.67,Month-to-month,Electronic check,Fiber optic,No,Yes,Yes,No,Yes
+70,80.35,5601.11,Month-to-month,Bank transfer (automatic),DSL,No,Yes,Yes,No,No
+62,56.92,3528.28,One year,Electronic check,DSL,Yes,No,No,No,No
+61,74.0,4470.71,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,No
+34,63.67,,Month-to-month,Credit card (automatic),DSL,No,Yes,No,No,No
+57,59.34,3347.79,One year,Mailed check,DSL,No,No,Yes,Yes,No
+28,30.48,818.06,One year,Bank transfer (automatic),No,No,No,Yes,No,No
+50,67.81,3387.07,Two year,Electronic check,Fiber optic,No,Yes,No,No,No
+47,60.09,2855.77,Month-to-month,Electronic check,No,No,Yes,Yes,No,Yes
+18,62.08,1130.7,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,Yes
+20,54.08,1096.85,Two year,Electronic check,DSL,No,Yes,No,No,Yes
+5,81.85,405.37,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+11,45.4,489.35,Month-to-month,Electronic check,DSL,Yes,Yes,No,No,Yes
+32,44.72,1454.68,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+35,72.21,2510.3,Month-to-month,Mailed check,Fiber optic,No,No,No,No,Yes
+12,51.93,648.14,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+31,48.49,1540.41,One year,Credit card (automatic),DSL,Yes,No,Yes,No,No
+44,59.02,2571.7,One year,Bank transfer (automatic),DSL,Yes,No,No,No,No
+17,67.03,1118.65,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+25,68.09,1685.79,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+27,65.39,1721.59,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,Yes,Yes
+37,49.45,1815.53,Month-to-month,Mailed check,No,Yes,Yes,Yes,Yes,Yes
+27,43.71,1219.24,Month-to-month,Electronic check,No,No,No,No,No,Yes
+54,82.38,4417.13,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+24,65.57,1613.34,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+32,78.82,2509.28,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,No
+28,41.91,1236.82,One year,Electronic check,DSL,No,No,No,No,Yes
+14,56.5,770.55,Month-to-month,Mailed check,DSL,No,No,Yes,Yes,No
+50,60.48,3019.83,Month-to-month,Mailed check,DSL,No,No,Yes,No,No
+17,44.33,726.34,One year,Mailed check,Fiber optic,No,No,No,Yes,No
+22,59.73,1293.38,One year,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+58,72.03,4217.64,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+69,73.86,5110.59,Month-to-month,Mailed check,DSL,Yes,No,No,No,No
+49,59.11,2927.33,Two year,Electronic check,DSL,No,Yes,No,No,No
+66,89.25,5851.01,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,No
+62,85.13,5297.88,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+35,55.67,1919.44,Month-to-month,Electronic check,No,Yes,No,No,No,Yes
+56,71.91,3986.68,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+24,60.76,1465.32,Month-to-month,Bank transfer (automatic),DSL,No,No,No,No,Yes
+34,36.65,1253.07,Month-to-month,Credit card (automatic),No,No,No,No,Yes,Yes
+39,53.91,2103.95,One year,Bank transfer (automatic),DSL,No,No,Yes,Yes,No
+70,52.23,3677.79,Month-to-month,Bank transfer (automatic),No,No,No,No,No,No
+62,83.99,5233.53,Month-to-month,Mailed check,Fiber optic,No,No,No,Yes,No
+36,59.34,2180.31,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+47,76.37,3553.53,Month-to-month,,Fiber optic,No,No,Yes,No,Yes
+15,65.73,1031.0,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+58,81.95,4809.71,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+40,90.16,3595.49,Month-to-month,Mailed check,Fiber optic,No,Yes,No,Yes,No
+39,63.24,2416.12,One year,Mailed check,Fiber optic,Yes,No,No,No,Yes
+56,77.65,4306.93,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+46,58.95,2697.65,Month-to-month,Mailed check,DSL,Yes,No,Yes,Yes,No
+6,48.98,354.31,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+21,45.23,950.41,Two year,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+13,28.58,352.98,Two year,Electronic check,No,Yes,No,Yes,Yes,No
+53,45.96,2415.4,One year,Electronic check,No,Yes,Yes,No,No,Yes
+3,32.32,57.28,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,Yes
+15,42.39,662.08,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+44,48.72,2141.1,One year,Electronic check,DSL,Yes,No,No,No,No
+51,76.55,3967.26,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+37,82.48,3070.61,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+62,74.1,4618.95,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+67,87.86,5879.29,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+10,72.8,695.25,Month-to-month,Mailed check,Fiber optic,Yes,Yes,No,Yes,Yes
+69,70.77,4857.12,Month-to-month,Credit card (automatic),DSL,No,Yes,No,No,No
+45,58.0,2568.74,One year,Electronic check,DSL,Yes,No,No,Yes,No
+46,70.94,3290.33,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,Yes,Yes
+7,40.5,271.97,Two year,Electronic check,Fiber optic,No,No,Yes,Yes,Yes
+45,83.64,3792.2,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,No
+53,85.46,4533.59,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,No
+42,65.38,2737.37,One year,Electronic check,Fiber optic,No,No,No,Yes,No
+7,38.65,235.43,Two year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+38,,1786.96,Two year,Mailed check,DSL,No,No,Yes,No,No
+68,62.76,4261.09,Two year,Credit card (automatic),DSL,No,No,Yes,Yes,No
+53,51.78,2771.18,Two year,Electronic check,DSL,No,No,No,No,No
+10,67.61,654.61,Month-to-month,Credit card (automatic),Fiber optic,No,Yes,Yes,No,Yes
+70,91.84,6447.32,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+70,80.35,5673.59,Month-to-month,Mailed check,DSL,No,No,Yes,No,No
+13,54.24,713.32,One year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+58,45.21,2645.88,Two year,Bank transfer (automatic),DSL,No,No,No,No,No
+30,79.42,2399.8,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+43,57.55,2531.38,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,No
+33,47.55,1580.19,Month-to-month,Mailed check,No,Yes,No,Yes,No,Yes
+57,71.34,4087.64,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+72,77.71,5594.12,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+58,75.13,4334.42,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,No
+68,65.34,4407.17,Two year,Credit card (automatic),Fiber optic,No,No,No,No,No
+69,82.12,5704.51,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,No
+7,18.0,95.75,Two year,Bank transfer (automatic),No,No,No,No,Yes,No
+19,18.35,370.95,One year,Credit card (automatic),No,No,No,Yes,No,No
+52,87.93,4584.79,Month-to-month,Electronic check,Fiber optic,No,No,Yes,Yes,No
+43,81.58,3535.42,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+4,34.58,122.9,Two year,Bank transfer (automatic),DSL,No,Yes,Yes,Yes,No
+7,55.15,362.32,Month-to-month,Bank transfer (automatic),DSL,No,No,No,No,Yes
+38,64.5,2462.39,Two year,Electronic check,Fiber optic,No,No,No,No,Yes
+45,80.23,3601.52,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+13,55.03,678.51,One year,Mailed check,Fiber optic,Yes,Yes,No,No,Yes
+13,40.77,588.19,Two year,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+10,62.24,598.66,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,Yes
+41,86.02,3496.91,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+1,44.58,37.31,Two year,Mailed check,Fiber optic,No,Yes,Yes,No,Yes
+42,29.23,1265.35,Month-to-month,Electronic check,No,Yes,No,No,Yes,No
+35,81.97,2803.96,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+34,81.89,2819.32,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+49,81.24,3953.55,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+38,66.53,2536.08,One year,Electronic check,Fiber optic,No,No,Yes,No,No
+53,45.62,2397.46,One year,Mailed check,No,Yes,No,No,No,No
+56,47.59,2724.63,Month-to-month,Electronic check,No,No,No,Yes,No,No
+67,81.28,5449.35,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+58,75.0,4328.48,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+38,77.76,2945.72,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+36,63.26,2279.98,One year,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+17,46.2,790.69,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+44,82.62,3648.56,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,Yes
+11,69.31,762.39,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,Yes
+68,81.59,5506.56,Month-to-month,Electronic check,DSL,No,No,Yes,No,No
+61,75.29,4582.6,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+9,,512.07,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+57,65.63,3721.06,Month-to-month,Electronic check,DSL,Yes,No,No,Yes,No
+9,53.05,497.61,One year,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+52,84.19,4379.07,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,No
+7,61.16,421.6,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+36,84.13,3064.57,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+48,78.74,3727.14,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+53,78.1,4119.28,Month-to-month,Bank transfer (automatic),DSL,Yes,Yes,Yes,Yes,No
+31,33.38,1071.67,Two year,Mailed check,No,Yes,No,Yes,No,No
+67,81.48,5514.04,One year,Credit card (automatic),Fiber optic,Yes,Yes,No,Yes,Yes
+56,88.75,5038.38,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+15,31.61,475.63,Two year,Electronic check,DSL,Yes,No,No,No,Yes
+49,64.91,3194.5,Month-to-month,Bank transfer (automatic),DSL,No,Yes,Yes,No,Yes
+53,79.19,4221.75,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+25,59.63,1528.9,Two year,Electronic check,Fiber optic,No,No,No,Yes,Yes
+54,85.61,4632.47,Month-to-month,Electronic check,Fiber optic,No,No,No,No,No
+65,56.49,3699.32,One year,Bank transfer (automatic),DSL,No,No,Yes,No,No
+59,64.87,3840.93,One year,Electronic check,Fiber optic,No,No,No,No,Yes
+55,97.06,5353.93,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+46,86.87,3968.47,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+20,78.46,1559.37,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+58,82.24,4754.18,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,No
+27,58.72,1549.75,Month-to-month,Electronic check,DSL,No,No,Yes,Yes,No
+39,67.35,2577.16,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,No
+23,54.61,1243.21,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+23,52.99,1210.74,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+12,28.79,348.68,Two year,Credit card (automatic),DSL,Yes,No,Yes,No,No
+70,77.96,5474.2,Month-to-month,Bank transfer (automatic),DSL,No,No,No,Yes,No
+11,73.52,814.34,Month-to-month,Mailed check,Fiber optic,Yes,Yes,Yes,No,Yes
+7,73.09,503.93,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+68,82.6,5589.3,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+40,47.73,1935.54,Two year,Credit card (automatic),DSL,Yes,No,Yes,No,No
+32,71.71,2291.72,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,Yes
+54,73.15,3937.29,Month-to-month,Credit card (automatic),DSL,No,No,No,Yes,No
+28,64.43,1798.48,Two year,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+10,74.21,720.09,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+53,84.1,4441.19,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,No
+13,,713.43,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,Yes
+40,57.65,2297.28,One year,Credit card (automatic),DSL,Yes,No,No,No,No
+69,72.16,4998.38,One year,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+68,54.84,3741.21,Month-to-month,Electronic check,No,Yes,No,No,Yes,No
+26,50.4,1356.91,Two year,Bank transfer (automatic),Fiber optic,Yes,Yes,Yes,No,Yes
+57,64.0,3684.43,Two year,Credit card (automatic),Fiber optic,No,No,No,No,No
+45,60.25,2769.95,Two year,Bank transfer (automatic),Fiber optic,No,Yes,Yes,Yes,Yes
+35,,1789.03,Month-to-month,Electronic check,DSL,No,No,Yes,Yes,No
+11,36.85,421.6,Month-to-month,Electronic check,No,Yes,No,Yes,Yes,Yes
+28,38.03,1050.11,Two year,Credit card (automatic),DSL,No,No,Yes,Yes,No
+47,54.74,2597.72,Month-to-month,Mailed check,No,No,No,Yes,No,No
+72,79.48,5702.72,One year,Mailed check,DSL,Yes,No,No,Yes,No
+1,41.19,20.0,One year,Mailed check,DSL,Yes,Yes,Yes,Yes,Yes
+52,67.22,3541.24,Month-to-month,Mailed check,DSL,Yes,No,No,Yes,No
+61,77.83,4710.18,One year,Mailed check,Fiber optic,No,Yes,No,No,No
+69,61.61,4263.97,Two year,Mailed check,DSL,Yes,No,No,No,No
+31,47.51,1446.38,One year,Credit card (automatic),DSL,Yes,No,Yes,No,No
+9,42.38,415.22,Month-to-month,Credit card (automatic),DSL,No,No,No,No,No
+20,49.71,1032.18,Two year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+62,70.33,4376.54,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,No
+64,47.12,3053.36,One year,Mailed check,No,No,No,No,No,No
+46,62.77,2887.46,Two year,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+9,28.5,323.56,One year,Credit card (automatic),No,No,No,No,Yes,Yes
+9,72.1,671.25,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,Yes,No,No,Yes
+35,74.8,2590.84,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+43,77.01,3313.63,Month-to-month,Bank transfer (automatic),Fiber optic,No,Yes,No,No,Yes
+3,41.63,120.3,Month-to-month,Bank transfer (automatic),DSL,No,Yes,No,Yes,Yes
+50,67.08,3346.52,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,No
+40,61.8,2422.32,One year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+1,36.08,47.69,Month-to-month,Mailed check,DSL,Yes,Yes,No,Yes,No
+7,45.1,274.11,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,Yes
+33,67.96,2167.03,Two year,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+53,69.56,3676.44,Month-to-month,Credit card (automatic),DSL,No,No,Yes,No,No
+60,55.24,3291.77,One year,Bank transfer (automatic),DSL,No,No,Yes,No,No
+32,47.29,1487.46,One year,Electronic check,DSL,No,No,No,No,No
+22,49.18,988.86,Month-to-month,Credit card (automatic),DSL,Yes,Yes,Yes,No,Yes
+70,64.19,4467.96,Month-to-month,Bank transfer (automatic),No,Yes,No,Yes,No,No
+34,70.96,2407.6,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+23,53.12,1202.81,Two year,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+32,51.77,1668.2,One year,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+1,28.47,70.25,Two year,Mailed check,DSL,Yes,No,No,No,No
+22,48.08,1073.15,Two year,Bank transfer (automatic),DSL,Yes,No,Yes,Yes,No
+38,66.65,2563.56,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,No
+67,69.64,4699.16,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+54,99.51,5342.75,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+57,48.63,2784.92,Two year,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+40,43.04,1751.55,Month-to-month,Mailed check,No,No,No,No,No,No
+8,58.38,453.93,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+29,50.33,1435.97,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+72,90.69,6545.38,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,No
+4,49.12,152.02,One year,Credit card (automatic),Fiber optic,No,No,No,Yes,Yes
+64,97.54,6210.12,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+50,59.18,2939.15,Two year,Credit card (automatic),Fiber optic,No,No,No,Yes,No
+21,33.89,725.19,Two year,Credit card (automatic),DSL,Yes,No,Yes,No,No
+57,85.02,4852.81,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,No
+61,74.0,4544.84,One year,Bank transfer (automatic),Fiber optic,No,No,Yes,No,No
+4,64.24,229.31,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+8,18.75,120.77,One year,Electronic check,No,No,No,No,No,Yes
+48,68.92,3324.1,One year,,Fiber optic,Yes,No,Yes,Yes,Yes
+72,71.99,5159.24,Two year,Bank transfer (automatic),Fiber optic,No,No,No,Yes,No
+2,60.81,103.52,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+48,76.02,3593.33,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,No
+10,51.37,522.43,One year,Electronic check,DSL,No,Yes,Yes,No,No
+47,65.73,3135.45,One year,Mailed check,Fiber optic,No,No,Yes,Yes,No
+45,81.21,3623.6,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,No
+7,61.19,458.95,Month-to-month,Mailed check,Fiber optic,No,No,No,Yes,Yes
+50,66.55,3325.84,Month-to-month,Electronic check,DSL,Yes,No,No,No,No
+65,47.34,3024.13,Two year,Electronic check,No,Yes,No,No,Yes,No
+63,87.5,5485.47,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,No
+3,59.83,150.79,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+18,44.01,782.73,Two year,Electronic check,DSL,Yes,No,No,Yes,No
+18,51.71,943.44,Month-to-month,Electronic check,DSL,No,No,Yes,No,Yes
+33,60.03,2036.45,One year,Mailed check,Fiber optic,Yes,Yes,No,No,Yes
+11,68.06,705.72,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+62,72.82,4500.42,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+56,61.46,3415.02,One year,Credit card (automatic),DSL,No,No,Yes,No,No
+59,62.04,3622.28,Two year,Electronic check,DSL,Yes,No,Yes,No,No
+15,57.09,859.28,Month-to-month,Bank transfer (automatic),DSL,Yes,Yes,Yes,No,Yes
+2,41.57,83.18,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+66,77.71,5074.48,One year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+21,75.63,1588.77,Month-to-month,Credit card (automatic),Fiber optic,Yes,Yes,No,No,Yes
+48,84.0,3995.96,Month-to-month,Mailed check,Fiber optic,No,Yes,No,No,No
+66,78.01,5148.91,Month-to-month,Credit card (automatic),DSL,No,Yes,Yes,Yes,No
+3,31.31,132.0,Two year,Electronic check,DSL,Yes,No,No,No,Yes
+1,49.93,63.82,One year,Electronic check,Fiber optic,No,No,No,No,Yes
+1,39.9,45.23,One year,Mailed check,Fiber optic,No,No,No,No,No
+12,58.28,683.45,One year,Mailed check,DSL,Yes,Yes,No,No,Yes
+4,49.88,201.52,Month-to-month,Credit card (automatic),DSL,No,No,No,Yes,Yes
+60,63.74,3841.0,Month-to-month,Electronic check,DSL,No,No,Yes,Yes,No
+44,80.41,3552.03,Month-to-month,Credit card (automatic),Fiber optic,No,Yes,Yes,No,No
+71,54.59,3872.64,One year,Credit card (automatic),No,Yes,No,Yes,No,No
+58,67.5,3921.74,Month-to-month,,DSL,No,No,Yes,No,No
+70,48.53,3357.54,Two year,Electronic check,DSL,No,No,No,No,No
+18,32.37,560.55,Two year,Mailed check,DSL,Yes,No,Yes,No,No
+21,39.2,844.48,Month-to-month,Electronic check,No,No,No,No,No,Yes
+62,30.87,1939.34,One year,Credit card (automatic),No,No,No,Yes,No,No
+18,42.9,775.08,Month-to-month,Mailed check,DSL,No,No,No,Yes,Yes
+5,44.47,266.72,Two year,,Fiber optic,No,No,Yes,No,Yes
+49,67.21,3308.76,Two year,Bank transfer (automatic),Fiber optic,Yes,Yes,No,No,No
+58,52.43,3033.67,Two year,Mailed check,DSL,Yes,No,No,Yes,No
+70,76.53,5320.62,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,Yes,No
+67,82.33,5558.94,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+9,67.96,634.72,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+56,46.86,2678.15,Month-to-month,Electronic check,No,No,No,No,No,No
+61,50.74,3159.87,Month-to-month,Credit card (automatic),No,No,No,No,No,No
+51,56.03,2818.96,Month-to-month,Credit card (automatic),No,Yes,No,Yes,Yes,No
+60,64.46,3829.08,Two year,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+61,71.22,4258.65,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,No
+33,50.91,1707.69,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,Yes
+3,,160.86,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+33,63.32,2092.62,One year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+15,21.65,287.9,One year,Electronic check,No,Yes,No,Yes,No,No
+9,41.33,369.26,One year,Electronic check,Fiber optic,No,No,Yes,No,Yes
+9,33.13,303.68,Two year,Mailed check,DSL,No,Yes,No,Yes,No
+51,60.83,3125.96,One year,Electronic check,DSL,Yes,No,Yes,No,Yes
+37,68.24,2532.94,Month-to-month,Mailed check,DSL,Yes,Yes,Yes,No,No
+39,78.38,3076.67,One year,Credit card (automatic),Fiber optic,Yes,Yes,No,No,Yes
+54,72.03,3885.82,Month-to-month,Electronic check,DSL,No,No,Yes,No,No
+40,73.86,2989.7,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,Yes,Yes
+46,73.13,3382.92,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+7,64.44,415.49,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+62,63.17,3958.29,One year,Credit card (automatic),DSL,Yes,No,No,Yes,No
+33,66.13,2219.0,Month-to-month,Mailed check,DSL,No,No,Yes,No,Yes
+12,61.01,746.1,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+59,87.69,,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+53,61.49,3308.64,Two year,,DSL,Yes,No,No,No,No
+4,64.65,209.62,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+14,52.09,766.44,One year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+2,37.16,60.04,Two year,Bank transfer (automatic),Fiber optic,Yes,Yes,Yes,No,No
+20,21.88,470.41,Month-to-month,Electronic check,No,No,No,Yes,No,Yes
+8,51.06,,One year,Credit card (automatic),DSL,Yes,No,No,No,Yes
+52,86.25,4447.77,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+38,47.6,1793.74,Month-to-month,Credit card (automatic),No,Yes,Yes,No,No,No
+71,82.05,5855.97,One year,Electronic check,Fiber optic,Yes,No,No,No,No
+54,57.61,3104.85,Two year,Electronic check,Fiber optic,No,No,Yes,No,No
+45,74.76,3345.68,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+37,59.0,2164.32,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+4,49.82,218.55,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,Yes
+6,33.57,253.94,Month-to-month,Credit card (automatic),DSL,No,No,No,No,No
+45,54.16,2373.16,One year,Mailed check,Fiber optic,No,No,No,No,No
+1,41.58,125.6,One year,Electronic check,DSL,Yes,No,Yes,No,Yes
+4,43.88,181.63,One year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+16,71.41,1159.96,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+64,81.04,5173.46,One year,Electronic check,Fiber optic,No,Yes,Yes,Yes,No
+34,48.9,1662.48,One year,Credit card (automatic),DSL,No,Yes,No,Yes,No
+52,56.61,2949.42,One year,Electronic check,DSL,Yes,No,No,No,Yes
+30,78.3,2317.47,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes,No,Yes
+13,64.35,812.38,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+27,80.37,2205.62,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+7,60.91,379.79,Month-to-month,Electronic check,DSL,No,Yes,No,No,Yes
+56,94.9,5327.57,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+14,36.89,505.35,Month-to-month,Electronic check,DSL,No,No,No,Yes,No
+28,53.48,1468.56,One year,Bank transfer (automatic),Fiber optic,No,No,Yes,Yes,No
+71,88.47,6340.88,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,No
+43,48.13,2040.88,Two year,Bank transfer (automatic),DSL,No,No,Yes,Yes,No
+34,65.94,2207.92,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+40,51.04,2035.96,One year,Mailed check,Fiber optic,No,No,No,No,Yes
+57,59.99,3396.42,Month-to-month,Electronic check,No,No,No,No,No,No
+19,66.2,1257.9,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+46,59.78,2754.34,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+63,65.23,4116.41,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+42,69.24,2904.48,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+33,57.91,1890.12,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,Yes
+11,54.4,617.7,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+18,18.0,320.65,One year,Bank transfer (automatic),No,No,No,Yes,No,No
+69,68.58,4717.48,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,Yes
+39,57.1,2271.15,Month-to-month,Credit card (automatic),No,Yes,No,No,No,No
+22,60.29,1322.72,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,Yes
+31,28.45,914.63,Two year,Bank transfer (automatic),No,Yes,Yes,No,Yes,No
+42,62.27,2652.22,Month-to-month,Electronic check,DSL,No,Yes,Yes,No,No
+39,87.34,3444.87,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+51,70.0,3590.69,Two year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+19,63.43,1205.17,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,Yes
+47,78.65,3694.53,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+32,58.2,1855.2,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,Yes,No
+68,89.51,6021.89,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+12,50.1,622.76,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,Yes,No
+11,60.88,676.98,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+34,29.8,1037.91,One year,Credit card (automatic),No,Yes,No,Yes,No,Yes
+37,65.54,2421.63,One year,Mailed check,Fiber optic,No,Yes,No,No,Yes
+50,78.57,3948.53,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+30,54.93,1606.63,One year,Electronic check,DSL,Yes,Yes,No,No,No
+66,75.06,4919.16,Month-to-month,Credit card (automatic),DSL,No,No,Yes,No,No
+35,40.53,1344.27,Two year,Electronic check,DSL,No,No,No,Yes,No
+10,38.2,377.94,Month-to-month,Electronic check,No,Yes,No,Yes,No,Yes
+9,48.36,412.07,One year,Bank transfer (automatic),Fiber optic,No,Yes,No,No,Yes
+71,71.43,5044.37,Month-to-month,Mailed check,DSL,No,No,No,Yes,No
+10,55.76,567.66,One year,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+69,78.07,5374.21,Month-to-month,Electronic check,DSL,No,No,No,Yes,No
+21,49.91,1005.04,One year,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+7,63.59,521.48,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes,Yes,Yes
+22,39.3,863.54,Two year,Electronic check,DSL,Yes,No,Yes,No,Yes
+45,60.44,2687.21,Month-to-month,Electronic check,DSL,No,No,No,Yes,No
+31,66.6,2044.53,One year,Electronic check,Fiber optic,No,No,No,No,No
+57,41.05,2334.59,Two year,Electronic check,No,Yes,No,No,Yes,No
+44,50.39,2211.8,Two year,Electronic check,DSL,Yes,No,Yes,No,No
+29,68.45,2024.22,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+46,68.63,3154.78,Month-to-month,Mailed check,DSL,No,No,No,No,Yes
+70,87.33,6168.78,Month-to-month,Credit card (automatic),Fiber optic,No,Yes,No,No,No
+30,70.58,2104.53,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,No
+12,40.54,499.22,One year,Electronic check,DSL,No,No,Yes,No,Yes
+30,54.82,1675.38,Two year,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+61,55.93,3447.54,Two year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+16,54.25,907.41,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,Yes
+69,79.8,5498.25,One year,Electronic check,Fiber optic,Yes,No,No,Yes,No
+43,47.81,2055.77,Two year,Mailed check,DSL,Yes,No,Yes,No,No
+44,51.26,2181.15,Two year,Electronic check,DSL,Yes,No,Yes,Yes,No
+23,55.99,1281.93,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+67,56.66,3829.22,Month-to-month,Mailed check,DSL,No,No,No,No,No
+3,39.0,143.9,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+22,55.09,1209.46,Month-to-month,Mailed check,DSL,No,No,Yes,Yes,No
+31,51.1,1635.08,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,No,Yes
+35,24.19,835.09,Two year,Electronic check,No,Yes,No,No,Yes,Yes
+35,47.71,1648.49,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+11,29.49,310.39,Two year,Credit card (automatic),DSL,No,No,No,No,Yes
+17,65.9,1086.58,One year,Credit card (automatic),Fiber optic,No,Yes,No,Yes,Yes
+7,62.85,458.6,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+42,74.75,3148.36,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+26,63.24,1662.42,Month-to-month,Electronic check,DSL,No,Yes,Yes,Yes,No
+41,32.08,1302.76,One year,Electronic check,No,No,No,No,No,No
+43,74.56,3204.34,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,No,Yes
+51,76.51,3836.65,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+40,84.83,3404.54,Month-to-month,Mailed check,Fiber optic,Yes,Yes,No,Yes,No
+47,70.88,3334.41,One year,Mailed check,Fiber optic,Yes,No,No,Yes,No
+43,48.02,2031.73,Month-to-month,Electronic check,No,No,Yes,No,Yes,Yes
+47,48.57,2279.82,Month-to-month,Electronic check,No,No,Yes,Yes,No,Yes
+45,52.25,2343.65,Month-to-month,Electronic check,No,No,No,No,No,No
+23,69.33,1647.55,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+18,58.99,1029.94,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+57,67.37,3849.87,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,No
+25,80.85,1988.59,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+40,55.83,2216.55,One year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+15,60.44,914.89,Month-to-month,Electronic check,Fiber optic,No,Yes,No,No,Yes
+32,78.45,2504.18,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+39,57.15,2228.6,Month-to-month,Bank transfer (automatic),DSL,No,No,No,No,Yes
+46,77.4,3570.41,Month-to-month,Mailed check,Fiber optic,No,No,No,No,No
+38,27.68,1037.04,One year,Electronic check,No,No,No,Yes,No,Yes
+26,71.9,1895.99,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+70,93.65,6546.24,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,No
+37,76.26,2818.73,Month-to-month,Mailed check,Fiber optic,No,No,Yes,No,Yes
+59,67.8,4010.91,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+54,61.39,3321.95,Month-to-month,Electronic check,DSL,No,No,Yes,No,Yes
+41,59.07,2441.39,Two year,Bank transfer (automatic),Fiber optic,No,No,Yes,No,No
+64,78.86,5056.49,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+10,35.45,368.6,One year,Electronic check,DSL,Yes,No,Yes,No,Yes
+67,100.7,6737.0,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+62,93.78,5782.36,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+37,69.4,2524.84,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,Yes,No
+53,50.02,2600.75,Two year,Mailed check,DSL,Yes,No,No,No,No
+38,46.23,1809.74,Two year,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+20,68.01,1293.79,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+58,81.64,4770.75,Month-to-month,,DSL,Yes,No,No,Yes,Yes
+18,57.51,1010.5,Two year,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+23,67.06,1577.98,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+38,82.17,3056.29,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+61,63.39,3859.61,Month-to-month,Credit card (automatic),No,Yes,No,No,Yes,No
+28,59.45,1708.21,One year,Bank transfer (automatic),Fiber optic,No,Yes,Yes,No,No
+36,62.12,2257.56,One year,Credit card (automatic),Fiber optic,No,No,No,No,No
+3,52.92,148.63,One year,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+9,37.48,278.99,Two year,Mailed check,DSL,Yes,No,Yes,Yes,Yes
+5,58.58,253.21,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+6,59.63,399.48,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+63,87.62,5509.51,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+61,66.71,4067.16,Month-to-month,Mailed check,DSL,No,No,Yes,No,No
+60,74.66,4488.19,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,Yes,No
+5,37.31,147.44,Month-to-month,Credit card (automatic),No,Yes,No,Yes,Yes,Yes
+6,61.28,379.89,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+21,49.41,1025.1,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+41,48.0,1977.0,Month-to-month,Bank transfer (automatic),No,Yes,No,No,No,Yes
+25,58.14,1436.27,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+36,68.29,2411.31,One year,Credit card (automatic),Fiber optic,Yes,Yes,Yes,No,Yes
+13,29.86,375.34,One year,Credit card (automatic),DSL,No,No,No,Yes,Yes
+53,50.73,2707.7,One year,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+23,52.47,1218.59,Two year,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+5,31.05,156.16,One year,Electronic check,DSL,Yes,Yes,Yes,No,Yes
+54,66.4,3612.76,Month-to-month,Credit card (automatic),DSL,No,No,Yes,No,No
+66,84.24,5553.97,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+2,35.16,72.01,One year,Bank transfer (automatic),DSL,Yes,No,No,No,Yes
+32,76.92,2446.93,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+60,96.09,5794.18,Month-to-month,Mailed check,Fiber optic,No,Yes,No,No,No
+51,44.35,2270.75,Month-to-month,Electronic check,No,Yes,No,No,No,No
+62,81.16,5015.18,Month-to-month,Electronic check,DSL,Yes,No,No,Yes,No
+30,41.93,1213.14,Month-to-month,Credit card (automatic),DSL,No,No,Yes,Yes,No
+27,68.51,1882.98,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,Yes
+52,44.64,2299.1,Two year,Electronic check,DSL,Yes,Yes,No,No,No
+12,63.52,764.38,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,Yes
+18,36.76,732.28,Month-to-month,Electronic check,No,Yes,No,No,No,Yes
+44,58.04,2577.91,Two year,Credit card (automatic),DSL,Yes,No,No,No,No
+49,76.55,3799.53,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+9,47.93,415.24,Two year,Electronic check,Fiber optic,Yes,Yes,Yes,No,Yes
+37,57.99,2177.81,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+27,68.13,1840.23,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+37,64.87,2411.33,One year,Mailed check,Fiber optic,No,No,Yes,No,No
+70,72.46,5132.77,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,No
+6,28.29,161.36,Two year,Mailed check,DSL,Yes,No,No,No,No
+72,66.12,4761.48,Two year,Electronic check,DSL,Yes,No,No,No,No
+33,65.97,2149.81,Month-to-month,Electronic check,Fiber optic,No,No,No,Yes,Yes
+56,87.23,4911.32,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+31,45.09,1381.05,Two year,Credit card (automatic),DSL,Yes,No,No,No,Yes
+23,50.0,1180.58,One year,Electronic check,Fiber optic,No,No,No,No,No
+56,40.25,2204.54,One year,Credit card (automatic),No,Yes,No,Yes,No,No
+50,88.21,4426.95,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,No
+11,47.22,500.16,One year,Electronic check,Fiber optic,No,No,No,No,No
+51,77.29,3963.82,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+55,41.7,2293.05,One year,Electronic check,No,Yes,No,No,No,No
+28,76.33,2121.09,Month-to-month,,Fiber optic,Yes,No,Yes,Yes,Yes
+67,58.95,3937.84,One year,Mailed check,DSL,Yes,No,No,Yes,No
+47,65.71,3063.01,Two year,Electronic check,Fiber optic,No,Yes,No,No,Yes
+25,69.28,1757.26,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+1,33.22,20.0,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,Yes,Yes
+49,93.82,4588.95,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+16,54.96,889.8,Two year,Credit card (automatic),Fiber optic,No,No,No,Yes,Yes
+55,57.95,3235.47,One year,Bank transfer (automatic),DSL,Yes,Yes,No,No,No
+38,53.87,2046.61,Month-to-month,Credit card (automatic),DSL,No,No,Yes,Yes,No
+34,77.67,2633.45,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+12,57.84,702.35,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,Yes,Yes
+52,62.59,3192.25,Month-to-month,Bank transfer (automatic),No,Yes,No,Yes,No,No
+12,28.59,307.11,Two year,Electronic check,DSL,No,No,Yes,Yes,Yes
+31,58.68,1807.85,One year,Bank transfer (automatic),DSL,Yes,No,No,No,No
+61,73.5,4462.33,Month-to-month,Credit card (automatic),DSL,Yes,Yes,No,No,No
+67,59.98,3970.42,Two year,Electronic check,DSL,Yes,No,Yes,Yes,No
+72,104.0,7513.97,Month-to-month,Credit card (automatic),Fiber optic,Yes,Yes,Yes,No,No
+69,68.11,4707.42,Two year,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+41,,2795.59,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+15,48.31,703.77,One year,Mailed check,DSL,Yes,No,No,No,Yes
+61,33.11,2022.32,Two year,Credit card (automatic),No,No,No,Yes,No,No
+58,66.53,3874.15,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,Yes
+72,71.65,5150.69,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+47,55.15,2605.42,Two year,Electronic check,DSL,Yes,No,Yes,No,No
+11,55.28,584.23,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+37,84.02,3111.66,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+33,48.21,1625.06,One year,Electronic check,DSL,Yes,No,No,Yes,Yes
+61,66.87,4115.76,Month-to-month,Electronic check,DSL,Yes,No,No,No,No
+29,55.43,1647.4,Month-to-month,Electronic check,Fiber optic,No,No,Yes,Yes,Yes
+24,71.51,1724.75,Month-to-month,Bank transfer (automatic),DSL,No,No,No,Yes,Yes
+6,39.36,237.12,One year,Bank transfer (automatic),DSL,No,Yes,No,No,Yes
+61,59.27,3602.05,Month-to-month,Bank transfer (automatic),No,Yes,No,Yes,No,No
+55,87.42,4753.98,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,No
+3,18.76,20.0,Two year,Mailed check,DSL,No,No,No,No,Yes
+32,53.13,,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+35,56.71,1981.6,Two year,Electronic check,DSL,Yes,No,No,No,Yes
+34,80.25,2770.87,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,No
+67,39.07,2657.03,Two year,Electronic check,No,Yes,No,No,Yes,Yes
+11,18.0,177.41,One year,Electronic check,No,Yes,No,No,Yes,Yes
+23,58.26,1364.43,Month-to-month,Electronic check,DSL,Yes,Yes,No,No,Yes
+14,,474.39,Two year,Electronic check,DSL,Yes,No,Yes,Yes,Yes
+18,76.89,1404.59,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+66,76.57,5077.83,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,No
+68,84.46,5780.73,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+4,36.45,131.01,One year,Credit card (automatic),DSL,Yes,No,No,No,Yes
+46,78.79,3654.59,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+17,43.47,682.75,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+14,72.71,1056.87,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,Yes,No,Yes,Yes
+22,68.15,1498.63,Month-to-month,,DSL,Yes,Yes,Yes,Yes,No
+14,53.63,750.74,Month-to-month,Mailed check,DSL,No,Yes,No,Yes,Yes
+36,67.92,2383.91,Month-to-month,Mailed check,Fiber optic,No,No,No,No,No
+72,90.23,6484.67,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+43,52.9,2315.23,Month-to-month,Electronic check,DSL,No,No,Yes,No,No
+53,58.05,3063.69,One year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+36,79.06,2867.73,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+2,43.52,88.08,One year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+7,75.79,562.4,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,Yes
+20,61.75,1240.82,Month-to-month,Mailed check,DSL,Yes,No,No,Yes,Yes
+18,45.34,788.23,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+61,76.32,4657.0,Month-to-month,Bank transfer (automatic),Fiber optic,No,Yes,Yes,No,Yes
+61,69.55,4290.33,Month-to-month,Mailed check,DSL,Yes,No,No,No,Yes
+62,63.34,3941.95,Two year,Electronic check,DSL,No,No,Yes,No,No
+46,74.05,3402.6,Month-to-month,Electronic check,DSL,Yes,No,No,Yes,No
+41,89.19,3724.56,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+47,64.71,3076.21,One year,Bank transfer (automatic),Fiber optic,No,No,No,Yes,No
+30,71.74,2176.79,Month-to-month,Mailed check,Fiber optic,No,Yes,Yes,No,No
+49,71.06,3491.7,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,No,Yes
+58,84.7,4934.4,Month-to-month,Mailed check,Fiber optic,No,No,No,Yes,No
+55,84.57,4674.4,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,No
+45,82.84,3662.4,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,Yes,Yes
+5,46.96,246.64,One year,Mailed check,DSL,Yes,No,No,Yes,No
+53,66.59,3524.55,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+27,68.14,1824.68,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,No
+54,62.77,3383.8,One year,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+39,64.18,2456.29,One year,Electronic check,DSL,No,No,No,No,No
+64,83.06,5261.73,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+25,45.99,1187.22,One year,Bank transfer (automatic),DSL,No,No,Yes,No,No
+68,69.3,4726.1,One year,Bank transfer (automatic),DSL,No,Yes,No,No,No
+61,67.97,4073.53,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+24,46.21,1091.85,Two year,Credit card (automatic),DSL,Yes,No,No,Yes,Yes
+35,77.48,2738.08,Month-to-month,Mailed check,Fiber optic,No,No,No,No,Yes
+39,56.77,2205.67,Month-to-month,Bank transfer (automatic),DSL,No,No,No,No,No
+56,81.99,4628.91,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+50,83.77,4220.08,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+62,88.21,5428.13,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,No
+27,34.01,913.94,Two year,Mailed check,No,Yes,No,Yes,No,No
+37,81.87,3015.6,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+32,61.98,1941.6,Month-to-month,Mailed check,DSL,Yes,No,No,Yes,No
+66,72.34,4730.58,Two year,Mailed check,Fiber optic,No,No,Yes,Yes,No
+22,54.12,1166.46,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,No,Yes
+43,76.66,3277.07,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+9,18.0,170.5,Two year,Credit card (automatic),No,No,No,Yes,Yes,No
+62,78.09,4873.04,Month-to-month,Mailed check,DSL,No,No,Yes,Yes,No
+28,,2109.77,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+25,63.5,1610.0,Month-to-month,Electronic check,DSL,No,No,Yes,No,Yes
+42,67.61,2831.52,Two year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+36,77.27,2799.81,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+62,75.06,4649.26,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,Yes,No
+39,76.5,2970.28,Month-to-month,Electronic check,Fiber optic,No,No,Yes,Yes,No
+38,73.91,2865.42,Month-to-month,Credit card (automatic),Fiber optic,No,Yes,Yes,No,No
+8,43.29,276.39,Two year,Electronic check,DSL,Yes,No,Yes,No,No
+2,55.25,54.3,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,Yes
+29,28.45,836.43,Two year,Electronic check,No,Yes,No,Yes,No,No
+72,80.31,5774.56,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,Yes,No
+67,76.27,5066.93,Month-to-month,Mailed check,DSL,Yes,No,Yes,Yes,No
+46,50.97,2312.85,Two year,Mailed check,DSL,Yes,Yes,No,No,Yes
+46,,2904.47,Month-to-month,Electronic check,DSL,No,No,Yes,Yes,No
+29,78.92,2315.51,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+13,33.35,469.93,Two year,Electronic check,DSL,Yes,No,Yes,No,Yes
+1,42.04,91.22,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,No
+25,52.15,1256.17,Month-to-month,Mailed check,No,Yes,Yes,Yes,No,Yes
+23,56.25,1252.64,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+14,63.35,843.79,Month-to-month,Credit card (automatic),DSL,Yes,Yes,No,Yes,No
+19,61.11,1199.68,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+2,70.48,153.48,Month-to-month,Mailed check,Fiber optic,No,No,No,No,Yes
+44,74.49,3279.96,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+67,82.31,5521.36,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,No
+50,73.32,3664.38,One year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+33,55.01,1781.53,Month-to-month,Mailed check,DSL,No,No,No,No,No
+31,59.23,1851.38,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+23,61.37,1406.04,Month-to-month,Electronic check,Fiber optic,No,Yes,No,No,Yes
+11,64.23,670.56,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+44,84.07,3716.32,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,Yes
+41,53.05,2162.44,One year,Credit card (automatic),DSL,Yes,No,No,No,Yes
+1,27.85,34.68,Month-to-month,Electronic check,No,Yes,Yes,No,No,Yes
+30,47.86,1432.11,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+21,61.12,1310.28,Two year,Bank transfer (automatic),Fiber optic,No,No,Yes,No,No
+13,,504.52,One year,Mailed check,DSL,No,No,No,Yes,Yes
+51,69.01,3492.77,Month-to-month,Mailed check,DSL,Yes,Yes,Yes,Yes,No
+38,48.87,1866.75,Two year,Credit card (automatic),DSL,No,Yes,Yes,No,No
+46,90.34,4166.06,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+52,91.12,,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes,Yes,No
+71,46.23,3313.24,Month-to-month,Mailed check,No,Yes,No,No,No,No
+58,85.51,4941.32,Month-to-month,Electronic check,DSL,No,No,Yes,No,No
+45,73.15,3311.99,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes,No,Yes
+64,62.56,3952.35,One year,Electronic check,DSL,Yes,No,No,Yes,No
+35,65.45,2287.14,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+71,71.01,5033.47,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+55,56.96,3176.04,Two year,Mailed check,DSL,Yes,No,No,No,Yes
+47,46.72,2191.33,One year,Mailed check,DSL,Yes,Yes,No,Yes,No
+66,72.66,4813.7,One year,,Fiber optic,No,No,Yes,No,No
+38,37.48,1371.54,One year,Credit card (automatic),No,No,No,No,No,Yes
+52,44.34,2295.16,Two year,Credit card (automatic),DSL,No,No,Yes,No,No
+21,57.61,1184.38,Month-to-month,Mailed check,Fiber optic,No,No,Yes,No,Yes
+70,78.66,5580.76,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,Yes,No
+45,61.72,2757.39,Month-to-month,Mailed check,DSL,No,No,Yes,No,Yes
+57,70.08,3996.68,Month-to-month,Mailed check,DSL,Yes,No,No,Yes,No
+34,39.17,1335.57,Month-to-month,Credit card (automatic),No,Yes,No,Yes,Yes,Yes
+63,61.97,3856.12,One year,Mailed check,DSL,No,No,Yes,No,No
+6,62.77,360.85,Month-to-month,Mailed check,Fiber optic,No,No,No,Yes,No
+9,41.16,382.55,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+37,54.59,2022.27,Month-to-month,Mailed check,DSL,No,No,Yes,No,Yes
+53,51.17,2642.94,Month-to-month,Mailed check,No,No,No,Yes,No,No
+59,81.76,4806.84,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+32,79.47,2573.73,Month-to-month,Mailed check,Fiber optic,Yes,Yes,No,No,Yes
+47,77.96,3681.69,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+40,78.64,3182.18,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+70,88.22,6145.71,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,Yes,No
+48,,2676.15,Month-to-month,Credit card (automatic),No,Yes,No,Yes,Yes,No
+31,60.88,1886.07,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+70,61.6,4359.7,Month-to-month,Bank transfer (automatic),No,Yes,No,Yes,Yes,No
+8,49.95,399.71,Month-to-month,Mailed check,DSL,No,No,Yes,No,Yes
+71,95.6,6725.91,Month-to-month,Credit card (automatic),Fiber optic,No,Yes,Yes,Yes,No
+12,,500.83,Month-to-month,Electronic check,No,Yes,Yes,Yes,Yes,Yes
+21,70.09,1458.5,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+60,100.38,6011.59,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+53,52.05,2715.23,One year,Bank transfer (automatic),No,Yes,Yes,Yes,No,No
+70,67.0,,Two year,Mailed check,DSL,Yes,No,Yes,No,No
+54,38.59,2068.08,Two year,Electronic check,No,Yes,No,No,No,Yes
+46,75.67,3527.87,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+25,44.51,1099.92,Month-to-month,Electronic check,No,No,No,No,Yes,Yes
+1,49.32,21.48,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+9,31.09,319.37,One year,Bank transfer (automatic),DSL,No,No,No,No,No
+22,26.44,579.51,One year,Mailed check,No,Yes,No,Yes,No,Yes
+3,39.05,115.25,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+37,51.99,1885.33,Two year,Electronic check,DSL,No,Yes,Yes,No,No
+56,80.3,4482.97,Month-to-month,Electronic check,DSL,Yes,Yes,Yes,No,Yes
+70,63.09,4429.15,One year,Electronic check,DSL,No,No,No,No,No
+36,24.94,,Two year,Bank transfer (automatic),No,No,No,Yes,No,No
+64,72.72,4637.65,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+71,62.67,4436.93,Two year,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+62,80.42,4988.18,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,No
+34,24.34,872.09,Two year,Electronic check,No,Yes,No,Yes,No,No
+24,23.44,553.61,One year,Credit card (automatic),No,Yes,No,Yes,Yes,No
+71,67.69,4785.0,Month-to-month,Electronic check,No,Yes,Yes,No,No,No
+18,56.47,1098.83,One year,Mailed check,Fiber optic,No,No,Yes,No,Yes
+30,69.23,2063.89,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,Yes,Yes
+6,46.15,271.2,One year,Credit card (automatic),DSL,Yes,No,Yes,Yes,Yes
+58,56.4,3260.62,One year,Bank transfer (automatic),DSL,Yes,No,No,No,No
+47,63.84,2992.03,One year,Electronic check,Fiber optic,No,No,Yes,No,No
+7,28.84,204.24,Two year,Bank transfer (automatic),DSL,No,No,Yes,No,No
+16,74.75,1223.67,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+40,66.64,2677.53,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,Yes
+39,74.85,2951.52,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,No
+58,75.67,4420.24,Month-to-month,Mailed check,Fiber optic,No,Yes,Yes,No,No
+20,60.1,1208.27,Month-to-month,Electronic check,Fiber optic,No,No,Yes,Yes,Yes
+67,67.73,4548.91,Month-to-month,Electronic check,No,Yes,No,No,No,No
+33,50.4,1696.39,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+60,66.06,3930.14,Month-to-month,Electronic check,No,Yes,No,No,No,No
+18,54.6,1057.71,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+3,53.36,144.72,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+4,40.31,150.7,Two year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+27,67.03,1773.34,Month-to-month,Electronic check,DSL,No,No,No,Yes,Yes
+69,96.02,6589.81,Month-to-month,Mailed check,Fiber optic,No,No,No,Yes,Yes
+4,44.58,207.55,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+27,56.46,1592.46,Month-to-month,Credit card (automatic),DSL,No,No,Yes,Yes,No
+8,46.22,352.77,Month-to-month,Electronic check,DSL,No,Yes,No,No,Yes
+68,92.41,6294.21,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,No
+49,66.01,3240.93,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+55,85.28,4720.34,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,No
+52,77.76,4110.18,One year,Electronic check,Fiber optic,No,No,No,Yes,No
+48,64.53,3142.89,Month-to-month,Electronic check,DSL,No,No,Yes,No,No
+56,49.41,2759.9,Two year,Electronic check,DSL,Yes,No,No,No,Yes
+1,40.25,56.11,Month-to-month,Mailed check,DSL,Yes,No,No,Yes,Yes
+63,72.61,4593.44,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+54,37.73,2037.07,One year,Electronic check,No,Yes,No,Yes,Yes,No
+54,34.78,1845.22,Two year,Mailed check,No,No,No,Yes,Yes,No
+29,46.83,1334.19,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+58,73.74,4311.45,Month-to-month,Electronic check,DSL,No,No,No,No,No
+28,67.24,1920.23,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+4,50.08,194.08,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+66,58.17,3847.06,Two year,Electronic check,DSL,Yes,No,No,No,No
+17,48.46,859.74,One year,Mailed check,DSL,No,No,No,Yes,No
+8,48.13,333.9,Month-to-month,Credit card (automatic),DSL,No,No,Yes,No,Yes
+45,78.42,3515.64,Two year,Credit card (automatic),Fiber optic,Yes,Yes,Yes,Yes,Yes
+17,59.01,1063.78,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,Yes
+62,66.95,4160.03,One year,Mailed check,DSL,No,No,Yes,No,No
+32,56.65,1778.83,One year,Electronic check,Fiber optic,No,No,No,No,Yes
+1,59.02,62.54,Month-to-month,Electronic check,Fiber optic,No,No,No,Yes,Yes
+69,68.86,4782.11,One year,Electronic check,DSL,No,No,No,No,No
+38,48.53,1767.73,Two year,Electronic check,DSL,No,No,No,No,Yes
+19,59.74,1140.27,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+49,46.58,2271.36,Month-to-month,Mailed check,No,No,No,Yes,No,Yes
+39,64.6,2470.04,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+3,56.18,170.99,One year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+55,89.33,4908.81,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+29,35.49,1028.57,Two year,Mailed check,DSL,No,No,Yes,No,No
+51,48.99,2487.91,Two year,Credit card (automatic),DSL,Yes,No,No,No,No
+65,71.83,4638.0,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+44,68.28,2960.6,Month-to-month,Mailed check,DSL,No,No,Yes,No,No
+49,46.97,2280.96,One year,Electronic check,DSL,No,No,Yes,No,No
+19,43.96,860.93,One year,Mailed check,DSL,No,No,No,No,Yes
+18,62.37,1129.73,Month-to-month,Electronic check,DSL,Yes,Yes,No,No,Yes
+30,71.23,2134.81,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+62,80.78,4977.36,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,No
+38,34.33,1293.19,Two year,Electronic check,DSL,No,No,No,No,No
+26,78.16,2054.2,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+57,53.56,3068.25,Two year,Credit card (automatic),DSL,No,No,Yes,No,No
+62,63.46,3920.15,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,Yes
+65,69.3,4426.24,Two year,Bank transfer (automatic),DSL,Yes,No,Yes,Yes,No
+22,59.23,1282.89,Month-to-month,Mailed check,DSL,No,No,Yes,Yes,No
+52,81.83,4240.72,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+43,52.56,2232.94,Two year,Mailed check,Fiber optic,No,No,Yes,No,No
+33,44.44,1453.98,Two year,Electronic check,Fiber optic,No,No,No,No,Yes
+29,84.04,2461.73,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,Yes,Yes
+9,49.51,444.47,Month-to-month,Electronic check,DSL,Yes,Yes,Yes,No,Yes
+20,47.92,988.06,Month-to-month,Electronic check,DSL,No,Yes,No,No,Yes
+40,67.61,2659.05,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+64,79.97,5109.1,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,No
+63,65.96,4097.35,Two year,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,No
+14,73.27,1012.98,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+49,58.34,2827.06,One year,Bank transfer (automatic),DSL,No,Yes,Yes,No,No
+7,57.33,439.76,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+49,70.16,3450.12,Month-to-month,Mailed check,DSL,Yes,No,No,Yes,No
+25,39.1,1007.82,One year,Credit card (automatic),DSL,No,No,No,No,Yes
+33,62.48,2048.89,Month-to-month,Mailed check,DSL,Yes,No,Yes,Yes,Yes
+52,62.33,3210.52,One year,Mailed check,Fiber optic,No,No,No,No,No
+31,66.97,2044.48,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,Yes,No
+59,53.39,3157.73,Two year,Mailed check,DSL,Yes,No,No,Yes,No
+39,48.19,1933.9,One year,Electronic check,DSL,Yes,No,No,Yes,No
+72,82.16,5928.14,Two year,Mailed check,Fiber optic,Yes,No,No,No,No
+46,73.32,3361.51,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+22,47.81,1046.06,Month-to-month,Credit card (automatic),DSL,No,No,No,No,Yes
+56,66.03,3696.94,Month-to-month,Mailed check,DSL,Yes,No,No,Yes,No
+30,73.56,2267.49,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+39,91.48,3604.8,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+10,54.83,556.14,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,No,No
+9,64.08,580.04,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+42,62.93,2652.14,Month-to-month,Credit card (automatic),DSL,No,No,No,No,No
+14,62.15,884.9,Month-to-month,Mailed check,Fiber optic,No,No,No,No,No
+72,60.65,4354.46,Month-to-month,Electronic check,No,Yes,No,Yes,No,Yes
+62,65.83,4056.17,Month-to-month,Electronic check,No,Yes,No,Yes,No,No
+51,73.68,3788.48,One year,Electronic check,Fiber optic,Yes,No,No,No,No
+53,89.92,4766.68,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+43,66.39,2883.07,Month-to-month,Bank transfer (automatic),DSL,No,No,No,Yes,No
+5,34.11,219.95,Month-to-month,Credit card (automatic),No,No,No,Yes,Yes,Yes
+29,57.56,1684.76,One year,Bank transfer (automatic),DSL,Yes,No,No,No,No
+36,85.19,3077.46,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,Yes,No
+66,91.65,6144.83,One year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+16,58.0,934.28,Two year,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+36,58.68,2079.88,Month-to-month,Credit card (automatic),DSL,No,Yes,Yes,Yes,No
+25,42.33,1049.91,Two year,Electronic check,DSL,No,No,Yes,Yes,Yes
+10,39.26,439.18,One year,Credit card (automatic),DSL,No,No,Yes,No,No
+8,63.12,466.15,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,Yes
+27,67.35,1795.8,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,Yes
+6,41.05,279.48,One year,Credit card (automatic),DSL,Yes,No,No,No,Yes
+5,40.16,192.67,Two year,Bank transfer (automatic),Fiber optic,No,Yes,No,No,Yes
+26,58.28,1511.85,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+15,51.96,811.62,Month-to-month,Bank transfer (automatic),DSL,No,Yes,Yes,No,No
+40,55.88,2213.57,One year,Electronic check,DSL,Yes,No,Yes,No,No
+2,53.44,62.82,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+22,45.16,951.84,One year,Electronic check,DSL,No,No,No,No,No
+33,64.09,2132.3,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,Yes
+70,75.91,5321.69,One year,Credit card (automatic),Fiber optic,No,No,Yes,Yes,Yes
+46,75.9,3470.69,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+64,57.01,3613.56,One year,Mailed check,DSL,No,No,Yes,No,No
+25,64.3,1599.47,One year,Bank transfer (automatic),Fiber optic,Yes,Yes,Yes,Yes,No
+33,61.95,2077.9,One year,Mailed check,Fiber optic,No,Yes,No,No,Yes
+31,61.64,1885.71,Two year,Electronic check,Fiber optic,Yes,Yes,Yes,Yes,No
+64,85.63,5460.49,Two year,Electronic check,Fiber optic,Yes,No,Yes,Yes,No
+70,79.88,5556.08,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,No
+70,76.1,5315.72,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+55,92.48,5096.29,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,No,No
+37,40.8,1573.2,Two year,,DSL,No,No,Yes,No,No
+39,51.42,2011.87,One year,Mailed check,Fiber optic,No,No,Yes,No,No
+71,84.0,5962.74,Month-to-month,Mailed check,Fiber optic,No,No,Yes,No,No
+21,58.47,1253.77,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+25,48.45,1232.14,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+65,40.57,2619.84,One year,Electronic check,No,No,No,Yes,No,No
+28,60.18,1754.07,Month-to-month,Mailed check,DSL,Yes,No,No,No,No
+17,71.23,1210.23,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+41,65.73,2701.87,Two year,Mailed check,Fiber optic,Yes,No,No,No,No
+24,57.8,1403.81,One year,Bank transfer (automatic),Fiber optic,No,No,No,Yes,Yes
+65,71.89,4683.27,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+66,96.01,6382.4,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,No
+23,32.2,722.84,Two year,Electronic check,No,Yes,No,No,No,Yes
+39,54.92,2165.28,One year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+71,69.49,4938.38,One year,Credit card (automatic),DSL,Yes,No,Yes,No,No
+54,64.71,3523.92,Month-to-month,Electronic check,DSL,Yes,No,No,No,No
+16,77.53,1233.98,Month-to-month,Electronic check,Fiber optic,Yes,Yes,Yes,No,Yes
+43,78.03,3344.99,Month-to-month,Electronic check,DSL,Yes,No,No,No,No
+45,73.19,3315.41,One year,Bank transfer (automatic),Fiber optic,Yes,Yes,No,Yes,No
+48,64.53,3108.36,Month-to-month,Bank transfer (automatic),DSL,No,Yes,No,Yes,Yes
+2,47.93,71.25,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,Yes
+22,55.38,1258.67,One year,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+62,56.24,3508.69,Two year,Electronic check,DSL,Yes,No,No,Yes,No
+18,59.99,1077.56,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,No
+22,72.58,1582.64,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+24,60.32,1458.69,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+13,69.08,917.79,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+12,31.22,326.76,Month-to-month,Electronic check,No,Yes,No,No,No,Yes
+25,56.25,1417.42,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+63,72.97,4616.87,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,No
+1,47.33,20.0,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+21,,1312.47,Two year,Mailed check,Fiber optic,No,Yes,Yes,Yes,No
+5,27.48,158.24,Two year,Electronic check,No,Yes,No,Yes,No,Yes
+41,79.97,3296.18,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,Yes,No
+19,57.26,1112.06,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,Yes
+58,78.93,4568.12,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,Yes,No
+43,81.67,3480.61,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+57,68.91,3873.88,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+46,78.48,3642.99,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+32,35.26,1149.52,One year,Credit card (automatic),DSL,No,No,Yes,No,No
+62,73.71,4604.88,Month-to-month,Electronic check,DSL,No,No,No,No,No
+35,57.0,1973.41,Two year,Mailed check,Fiber optic,Yes,Yes,Yes,No,No
+69,91.99,6371.63,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,No
+72,92.9,6643.46,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+43,76.48,3262.63,Month-to-month,Credit card (automatic),DSL,Yes,Yes,No,No,Yes
+49,82.69,4055.39,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,No
+19,59.62,1152.62,Month-to-month,Credit card (automatic),DSL,No,Yes,Yes,No,No
+59,66.08,3948.81,Two year,Electronic check,Fiber optic,Yes,No,Yes,Yes,No
+49,71.52,3497.44,Month-to-month,Mailed check,DSL,Yes,No,No,No,No
+65,86.26,5581.14,Month-to-month,Mailed check,DSL,Yes,Yes,Yes,No,Yes
+20,41.49,802.34,One year,Credit card (automatic),DSL,No,No,No,No,No
+57,83.47,4737.38,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+34,27.13,988.91,One year,Bank transfer (automatic),No,No,No,No,No,No
+14,73.39,1050.22,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,No,No,Yes
+13,42.8,589.76,Two year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+41,73.78,3017.98,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,No
+24,70.91,1701.78,Month-to-month,Mailed check,Fiber optic,No,No,Yes,Yes,No
+8,35.97,308.7,One year,Electronic check,DSL,Yes,No,Yes,No,Yes
+31,44.23,1356.01,Two year,Mailed check,Fiber optic,No,No,Yes,Yes,No
+48,90.7,4345.1,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,No
+23,38.75,871.06,One year,Bank transfer (automatic),DSL,Yes,No,No,No,No
+69,80.85,5565.46,Month-to-month,Credit card (automatic),DSL,Yes,Yes,Yes,No,Yes
+57,69.93,3987.64,Month-to-month,Mailed check,DSL,Yes,No,No,No,Yes
+37,62.86,2301.31,Month-to-month,Mailed check,DSL,Yes,No,Yes,Yes,No
+68,68.79,4686.45,One year,Electronic check,Fiber optic,No,No,Yes,Yes,No
+32,62.19,1998.48,Month-to-month,Mailed check,DSL,No,No,Yes,No,No
+11,49.11,534.89,One year,Mailed check,Fiber optic,No,No,No,No,No
+3,68.25,179.93,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+68,70.44,4793.41,Two year,Electronic check,Fiber optic,Yes,No,No,No,No
+70,70.3,4905.72,Two year,Bank transfer (automatic),DSL,No,No,Yes,Yes,No
+54,73.87,3990.49,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+8,40.59,357.66,Month-to-month,Mailed check,DSL,No,Yes,No,Yes,Yes
+22,76.92,1654.62,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+3,50.69,217.29,Two year,Mailed check,Fiber optic,Yes,Yes,Yes,No,No
+4,60.35,239.22,Month-to-month,Mailed check,Fiber optic,No,No,Yes,No,Yes
+18,70.19,1275.73,Month-to-month,Mailed check,Fiber optic,No,Yes,Yes,No,No
+42,86.33,3603.16,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,Yes,Yes,No,No
+5,37.55,222.01,One year,Electronic check,DSL,No,Yes,Yes,No,No
+71,74.15,5261.21,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,No
+33,80.76,2653.23,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+19,43.01,800.0,Two year,Mailed check,DSL,Yes,No,Yes,No,No
+38,86.67,3285.43,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+57,79.74,4557.47,Two year,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+23,71.83,1657.34,Month-to-month,Electronic check,Fiber optic,No,Yes,Yes,Yes,No
+4,45.43,180.54,Month-to-month,Credit card (automatic),DSL,Yes,Yes,No,No,Yes
+4,55.94,202.4,Two year,Mailed check,Fiber optic,Yes,No,Yes,Yes,No
+62,52.29,3218.97,One year,Bank transfer (automatic),DSL,No,No,No,Yes,No
+9,54.08,472.87,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+46,62.66,2896.15,Month-to-month,Electronic check,DSL,No,No,Yes,Yes,No
+28,71.02,2008.32,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+56,76.29,4295.92,Month-to-month,Mailed check,DSL,No,Yes,No,No,Yes
+5,47.22,236.04,Month-to-month,Mailed check,DSL,No,No,No,Yes,Yes
+65,96.33,6272.92,Month-to-month,Credit card (automatic),Fiber optic,Yes,Yes,Yes,No,No
+51,79.06,4026.8,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+33,61.81,1987.31,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,No
+15,28.63,423.01,Month-to-month,Electronic check,No,No,No,No,No,Yes
+71,60.26,4266.89,Month-to-month,Credit card (automatic),No,No,Yes,Yes,Yes,No
+22,70.19,1512.95,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,Yes,No
+36,60.77,2170.55,Two year,Bank transfer (automatic),DSL,Yes,Yes,No,No,No
+29,54.99,1598.87,One year,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+17,58.9,967.24,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,Yes,No,Yes,No
+30,55.37,1639.79,One year,Credit card (automatic),DSL,No,Yes,Yes,No,Yes
+11,33.65,416.54,Two year,Bank transfer (automatic),DSL,No,No,No,No,No
+1,50.66,20.0,Month-to-month,Electronic check,DSL,Yes,Yes,Yes,No,Yes
+21,,1145.87,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,Yes,Yes
+9,59.37,499.33,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+30,73.13,2171.3,Month-to-month,Credit card (automatic),DSL,Yes,No,Yes,No,No
+63,72.16,4540.22,One year,Credit card (automatic),Fiber optic,No,No,Yes,Yes,Yes
+12,33.97,378.05,Two year,Electronic check,Fiber optic,No,No,Yes,Yes,Yes
+1,58.92,76.13,Month-to-month,Electronic check,Fiber optic,No,No,No,Yes,No
+8,28.84,271.23,One year,Electronic check,No,Yes,No,Yes,Yes,No
+37,68.59,2563.03,Month-to-month,Mailed check,DSL,Yes,Yes,Yes,No,Yes
+20,47.09,972.55,One year,Electronic check,Fiber optic,No,No,Yes,Yes,No
+36,48.25,1695.74,One year,Bank transfer (automatic),DSL,Yes,Yes,Yes,No,No
+3,26.85,73.25,Month-to-month,Mailed check,No,Yes,No,No,Yes,Yes
+24,50.93,1236.34,Month-to-month,Credit card (automatic),No,Yes,No,Yes,No,Yes
+30,43.57,1333.24,One year,Electronic check,DSL,No,No,No,No,No
+32,43.33,1439.09,Two year,Mailed check,Fiber optic,No,No,No,No,No
+40,68.3,2764.26,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+57,70.0,4016.68,Month-to-month,Credit card (automatic),DSL,No,No,No,No,Yes
+34,60.61,2139.63,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,Yes
+61,69.33,4231.87,Month-to-month,,DSL,Yes,No,No,No,Yes
+39,59.17,2298.83,One year,Electronic check,Fiber optic,Yes,No,No,No,No
+19,58.57,1118.15,One year,Credit card (automatic),Fiber optic,No,No,No,Yes,No
+17,44.14,722.84,One year,Electronic check,DSL,Yes,No,Yes,No,Yes
+24,57.17,1374.15,Two year,Bank transfer (automatic),Fiber optic,Yes,No,Yes,Yes,No
+44,64.77,2798.01,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+18,53.57,948.3,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,Yes
+66,70.39,4642.26,Month-to-month,Electronic check,DSL,No,No,No,No,No
+35,62.52,2216.51,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,No
+63,78.84,5000.22,Month-to-month,Mailed check,DSL,No,No,No,No,Yes
+50,61.49,3045.47,Two year,Electronic check,DSL,Yes,No,Yes,No,No
+25,38.92,1035.22,One year,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+17,36.9,631.76,Two year,Mailed check,DSL,Yes,No,Yes,No,No
+54,85.84,4642.33,Month-to-month,Mailed check,Fiber optic,No,No,No,No,Yes
+24,70.09,1633.69,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+18,82.79,1471.65,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,Yes,No,No,Yes
+67,86.38,5818.65,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,No
+35,87.4,3064.1,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,Yes,No,No,Yes
+4,48.65,197.84,Month-to-month,Electronic check,DSL,No,Yes,No,No,Yes
+36,65.97,2381.61,Month-to-month,Credit card (automatic),DSL,No,No,No,No,No
+34,33.53,1096.71,Two year,Bank transfer (automatic),No,Yes,No,No,No,No
+63,47.27,2974.87,Month-to-month,Electronic check,No,No,No,No,No,No
+52,57.7,3042.64,Month-to-month,Electronic check,No,Yes,No,Yes,No,No
+14,60.33,877.28,One year,Electronic check,Fiber optic,Yes,No,No,No,No
+11,52.83,577.36,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,Yes
+44,44.32,1997.08,Two year,Electronic check,DSL,No,No,Yes,No,No
+4,27.37,71.71,One year,Credit card (automatic),DSL,Yes,No,No,No,No
+23,70.95,1602.74,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+10,53.75,593.43,One year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+2,18.0,53.34,One year,Mailed check,No,No,No,Yes,Yes,No
+67,76.19,5096.4,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+7,43.08,299.88,Two year,Credit card (automatic),Fiber optic,No,No,Yes,No,Yes
+1,40.6,20.0,One year,Electronic check,Fiber optic,No,No,Yes,No,Yes
+68,78.62,5354.19,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+14,52.3,738.13,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+59,48.15,2841.24,One year,Electronic check,No,No,No,No,No,No
+3,34.95,70.04,Two year,Electronic check,DSL,Yes,Yes,No,Yes,Yes
+12,18.0,223.94,One year,Mailed check,No,Yes,No,Yes,Yes,Yes
+8,32.34,242.85,One year,,Fiber optic,No,No,Yes,No,Yes
+51,85.62,4337.29,Month-to-month,Mailed check,Fiber optic,No,No,No,Yes,Yes
+45,71.6,3259.94,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,No
+35,56.01,2025.59,Two year,Credit card (automatic),Fiber optic,No,No,Yes,Yes,No
+18,77.28,1449.35,Month-to-month,Credit card (automatic),Fiber optic,Yes,Yes,Yes,No,Yes
+7,56.32,413.71,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,Yes
+41,53.62,2190.31,Month-to-month,Mailed check,No,Yes,Yes,Yes,Yes,Yes
+17,54.12,918.01,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,Yes
+43,64.85,2800.6,One year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+50,86.03,4288.68,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+62,97.28,6071.06,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+36,63.58,2227.9,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+1,39.81,30.94,One year,Credit card (automatic),DSL,No,No,No,Yes,Yes
+21,59.69,1277.5,One year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+62,60.68,3737.06,One year,Electronic check,DSL,No,No,No,Yes,No
+39,66.98,2605.04,One year,Electronic check,DSL,Yes,No,Yes,No,No
+45,78.17,3535.28,One year,Mailed check,Fiber optic,Yes,No,Yes,Yes,No
+33,72.92,2451.96,One year,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+12,57.11,646.55,Month-to-month,Electronic check,Fiber optic,No,No,Yes,Yes,Yes
+65,90.4,5835.16,One year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+56,75.71,4211.19,Month-to-month,Mailed check,DSL,Yes,Yes,Yes,No,No
+72,74.54,5320.4,Month-to-month,Credit card (automatic),DSL,No,No,No,Yes,No
+62,41.44,2525.57,Month-to-month,Electronic check,No,No,No,Yes,No,No
+21,37.41,756.38,Two year,Credit card (automatic),DSL,No,No,No,No,Yes
+19,50.05,987.95,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,No
+18,71.55,1278.53,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+67,71.18,4770.04,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+41,88.74,3609.52,Month-to-month,Bank transfer (automatic),Fiber optic,No,Yes,No,Yes,No
+33,53.16,1773.27,One year,Mailed check,DSL,Yes,No,No,No,Yes
+70,75.68,5353.82,Two year,Mailed check,DSL,Yes,No,Yes,No,No
+44,61.66,2686.49,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+66,87.0,5793.42,One year,Credit card (automatic),Fiber optic,Yes,No,No,No,No
+71,77.63,5522.93,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+6,34.95,210.2,Month-to-month,Credit card (automatic),No,Yes,No,Yes,No,Yes
+27,51.86,1412.23,Two year,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+53,69.16,3677.32,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+59,84.45,5038.32,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,Yes
+11,47.46,537.69,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+23,53.79,1253.45,Month-to-month,Electronic check,DSL,Yes,Yes,Yes,No,No
+40,58.85,2341.17,Month-to-month,Mailed check,DSL,No,No,Yes,No,No
+58,83.3,4856.35,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,No
+9,67.53,579.08,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+44,47.57,2096.44,Two year,Bank transfer (automatic),DSL,No,No,No,No,No
+22,77.9,1800.28,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+16,62.33,922.17,Month-to-month,Mailed check,Fiber optic,Yes,Yes,No,Yes,Yes
+38,62.5,,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+30,74.27,2236.13,Month-to-month,Electronic check,Fiber optic,No,No,No,Yes,Yes
+46,69.26,3179.08,Two year,Credit card (automatic),Fiber optic,Yes,Yes,Yes,No,Yes
+23,56.18,1286.07,Month-to-month,Electronic check,DSL,Yes,Yes,No,No,No
+60,67.6,4059.01,One year,Credit card (automatic),DSL,Yes,No,No,No,No
+6,43.01,250.51,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+63,83.19,5247.37,Month-to-month,Credit card (automatic),Fiber optic,No,Yes,Yes,No,Yes
+3,37.77,98.69,One year,Bank transfer (automatic),DSL,No,Yes,No,No,Yes
+53,67.39,3632.18,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+25,64.61,1607.75,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,No
+28,57.26,1620.33,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+2,27.98,35.89,Two year,Bank transfer (automatic),DSL,Yes,Yes,Yes,Yes,No
+51,34.08,1765.85,Two year,Credit card (automatic),No,Yes,No,No,Yes,No
+12,68.5,844.0,Month-to-month,Mailed check,Fiber optic,No,No,Yes,Yes,Yes
+48,84.07,4047.81,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+53,77.6,4082.06,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,Yes,No
+61,59.55,3609.76,Two year,Mailed check,DSL,No,Yes,No,No,No
+51,80.28,4144.69,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+22,51.01,1099.21,Month-to-month,Mailed check,DSL,Yes,Yes,No,No,Yes
+54,65.24,3542.13,One year,Bank transfer (automatic),Fiber optic,No,Yes,No,No,No
+60,48.97,2910.01,Two year,Credit card (automatic),DSL,No,No,Yes,No,No
+23,31.86,763.0,Two year,Mailed check,DSL,No,No,No,No,Yes
+9,66.44,577.33,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+65,69.07,4460.88,Month-to-month,Electronic check,No,Yes,Yes,Yes,Yes,No
+11,27.22,278.06,Two year,Mailed check,No,No,No,Yes,No,No
+43,53.77,2295.4,Two year,Electronic check,Fiber optic,No,No,Yes,Yes,Yes
+18,78.68,1428.46,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,Yes
+10,49.05,492.56,One year,Bank transfer (automatic),DSL,Yes,No,Yes,No,Yes
+56,80.31,4464.3,Month-to-month,Mailed check,Fiber optic,No,No,Yes,No,No
+11,68.79,755.87,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+49,90.49,4399.92,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+50,48.65,2451.63,Month-to-month,Credit card (automatic),No,No,No,Yes,No,No
+5,60.93,329.47,Month-to-month,Electronic check,Fiber optic,No,Yes,Yes,Yes,Yes
+13,28.09,364.4,Two year,Bank transfer (automatic),DSL,No,No,Yes,No,No
+58,68.44,3977.66,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+37,81.07,3052.26,Month-to-month,Credit card (automatic),Fiber optic,Yes,Yes,Yes,No,Yes
+9,43.29,384.89,Month-to-month,Credit card (automatic),DSL,No,No,Yes,No,Yes
+72,89.95,6447.92,Month-to-month,Mailed check,Fiber optic,Yes,Yes,No,Yes,No
+20,68.03,1378.04,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,Yes,No
+1,39.74,20.0,One year,Mailed check,Fiber optic,Yes,No,Yes,Yes,Yes
+67,78.49,5252.28,Month-to-month,Bank transfer (automatic),DSL,No,No,No,No,No
+2,51.8,85.63,One year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+40,54.6,2162.9,Two year,Electronic check,Fiber optic,No,No,No,No,No
+72,93.02,6689.95,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,No
+42,55.26,2347.86,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+43,67.35,2929.31,Two year,Bank transfer (automatic),Fiber optic,Yes,No,No,Yes,No
+28,44.22,1266.06,Two year,Credit card (automatic),DSL,Yes,No,No,Yes,No
+10,49.57,505.8,One year,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+42,69.91,2928.54,One year,Electronic check,Fiber optic,Yes,No,No,Yes,No
+65,60.4,3854.97,One year,Credit card (automatic),DSL,Yes,No,Yes,No,Yes
+7,29.04,214.28,One year,Electronic check,DSL,Yes,No,Yes,No,Yes
+64,95.54,6046.43,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,No
+30,59.63,1731.27,Two year,Credit card (automatic),Fiber optic,No,Yes,Yes,No,No
+39,62.34,2426.33,One year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+12,28.85,354.19,One year,Electronic check,No,Yes,Yes,No,Yes,Yes
+45,88.8,3982.37,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,No,Yes
+14,74.13,1083.92,Month-to-month,Mailed check,Fiber optic,Yes,No,No,No,Yes
+20,62.11,1256.12,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,Yes,Yes
+52,75.47,3916.82,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,No
+4,54.9,261.18,Month-to-month,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+33,69.48,2339.78,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,Yes,Yes
+43,76.12,3288.7,Month-to-month,Electronic check,DSL,Yes,No,No,Yes,Yes
+10,48.13,458.04,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,Yes,No
+22,54.32,1178.58,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,Yes
+25,33.55,795.31,Two year,Bank transfer (automatic),DSL,No,No,No,No,No
+48,79.41,3810.39,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,No,No
+71,62.88,4433.17,Month-to-month,Mailed check,No,Yes,No,Yes,No,No
+61,66.27,4032.58,Month-to-month,Credit card (automatic),DSL,No,Yes,No,No,No
+14,56.31,796.1,Month-to-month,Electronic check,DSL,No,No,Yes,No,Yes
+2,43.53,27.55,Month-to-month,Electronic check,DSL,No,No,No,No,Yes
+4,60.17,202.79,One year,Bank transfer (automatic),Fiber optic,No,No,No,No,Yes
+43,58.81,2513.56,Two year,Electronic check,Fiber optic,Yes,Yes,Yes,No,Yes
+12,71.44,855.69,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+17,59.5,996.65,One year,Bank transfer (automatic),Fiber optic,No,No,Yes,No,Yes
+62,86.43,5350.54,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,No
+63,86.98,5458.53,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,Yes
+61,85.92,5197.77,Month-to-month,Mailed check,Fiber optic,Yes,Yes,No,No,No
+19,29.59,546.19,Month-to-month,Bank transfer (automatic),No,No,No,No,Yes,No
+45,55.25,2479.69,One year,Electronic check,DSL,Yes,No,No,Yes,No
+44,57.92,2539.35,One year,Mailed check,DSL,Yes,Yes,No,Yes,No
+14,40.19,565.96,One year,Bank transfer (automatic),Fiber optic,No,No,Yes,No,No
+40,75.26,,Month-to-month,Credit card (automatic),DSL,No,No,Yes,No,No
+38,33.54,1295.08,One year,Bank transfer (automatic),No,Yes,No,Yes,No,No
+29,56.94,1632.36,Month-to-month,Electronic check,DSL,No,No,Yes,Yes,Yes
+55,68.99,3747.32,Month-to-month,Mailed check,DSL,Yes,No,Yes,No,No
+49,76.95,3808.6,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+39,63.4,2484.27,One year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+53,57.33,3009.98,Two year,Mailed check,DSL,Yes,Yes,No,No,No
+55,51.16,2822.27,Month-to-month,Electronic check,No,No,No,No,Yes,No
+41,84.28,3487.49,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+20,58.36,1219.14,One year,Mailed check,Fiber optic,Yes,No,Yes,Yes,No
+55,72.48,3993.68,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+52,79.84,4183.53,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,No,No,No
+71,49.84,3502.18,One year,Electronic check,No,No,Yes,Yes,No,No
+11,37.0,405.95,One year,Bank transfer (automatic),DSL,No,Yes,Yes,Yes,No
+31,58.97,1817.98,Two year,Electronic check,Fiber optic,No,No,Yes,No,Yes
+67,88.59,5945.52,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+38,59.65,2315.09,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+68,90.47,6159.63,Month-to-month,Mailed check,Fiber optic,Yes,No,No,Yes,Yes
+1,25.79,20.0,Two year,Electronic check,DSL,No,No,No,No,Yes
+3,45.03,97.19,Month-to-month,Electronic check,DSL,No,No,Yes,Yes,Yes
+58,69.26,4066.56,Month-to-month,Mailed check,DSL,No,No,Yes,Yes,No
+26,64.85,1701.43,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,Yes
+38,69.69,2661.64,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,Yes
+31,62.42,1924.66,Month-to-month,Electronic check,DSL,No,No,No,Yes,No
+30,80.7,2429.13,Month-to-month,Electronic check,Fiber optic,No,No,Yes,No,Yes
+68,70.48,4762.91,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,No
+7,50.65,366.16,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,Yes
+56,48.75,2694.48,One year,Electronic check,DSL,Yes,No,Yes,No,No
+65,76.22,4943.8,Two year,Bank transfer (automatic),Fiber optic,No,Yes,Yes,No,No
+48,63.86,3046.02,One year,Mailed check,Fiber optic,Yes,Yes,No,No,Yes
+29,53.64,1457.96,Month-to-month,Bank transfer (automatic),DSL,No,Yes,No,Yes,No
+12,68.39,810.32,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,Yes,Yes
+50,62.27,3086.58,Two year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+34,61.75,2093.18,Month-to-month,Electronic check,DSL,Yes,Yes,Yes,Yes,Yes
+11,63.04,693.5,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,Yes
+26,62.58,1680.06,Two year,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+70,34.9,2452.33,Two year,Bank transfer (automatic),No,No,No,Yes,Yes,No
+20,59.68,1203.52,Month-to-month,Credit card (automatic),DSL,Yes,Yes,No,Yes,Yes
+13,34.08,457.88,One year,Bank transfer (automatic),DSL,No,No,Yes,No,Yes
+50,75.42,3797.12,Month-to-month,Electronic check,DSL,Yes,No,Yes,No,Yes
+15,59.84,911.19,One year,Electronic check,Fiber optic,Yes,No,No,No,No
+67,75.64,5076.22,Month-to-month,Mailed check,Fiber optic,No,No,Yes,Yes,No
+62,77.67,4836.92,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,No
+71,76.29,5343.47,One year,Credit card (automatic),Fiber optic,Yes,No,No,Yes,No
+66,90.62,6043.44,Month-to-month,Mailed check,Fiber optic,No,Yes,Yes,No,No
+18,45.97,875.09,One year,Credit card (automatic),Fiber optic,No,No,Yes,Yes,No
+16,57.43,925.34,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,No
+25,65.56,1596.56,Two year,Mailed check,Fiber optic,No,No,Yes,No,Yes
+34,42.06,1466.45,Two year,Electronic check,DSL,No,No,No,Yes,No
+64,82.54,5261.8,Month-to-month,Bank transfer (automatic),Fiber optic,No,No,Yes,No,No
+53,60.46,3220.24,One year,Electronic check,DSL,Yes,Yes,No,Yes,No
+47,73.34,3408.3,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,No
+64,98.49,6370.39,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+47,69.53,3224.52,Month-to-month,Mailed check,DSL,No,Yes,Yes,No,No
+28,35.31,990.65,Two year,Electronic check,DSL,No,Yes,Yes,No,Yes
+30,50.9,1463.4,Two year,Electronic check,Fiber optic,Yes,No,Yes,Yes,Yes
+38,56.19,2134.05,Two year,Mailed check,Fiber optic,No,No,Yes,No,No
+7,52.24,352.94,Two year,Electronic check,Fiber optic,Yes,No,No,No,Yes
+54,60.89,3322.39,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+47,71.33,3339.77,Month-to-month,Bank transfer (automatic),DSL,No,No,No,No,Yes
+53,66.8,3574.57,Two year,Electronic check,Fiber optic,Yes,No,No,No,No
+39,46.97,1801.05,One year,Bank transfer (automatic),DSL,Yes,No,No,No,No
+57,86.84,4941.64,Month-to-month,Mailed check,Fiber optic,Yes,Yes,Yes,No,Yes
+69,76.54,5273.49,One year,Electronic check,DSL,Yes,No,Yes,No,No
+42,67.07,2831.84,Month-to-month,Electronic check,Fiber optic,No,No,No,No,No
+32,66.51,2139.33,Month-to-month,Electronic check,Fiber optic,No,No,Yes,Yes,Yes
+8,70.32,584.19,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+57,57.95,3311.08,Month-to-month,Electronic check,No,Yes,No,No,No,No
+66,72.95,4834.71,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,No
+51,59.24,2994.24,Two year,Credit card (automatic),DSL,Yes,No,Yes,No,No
+63,82.42,5204.36,One year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+63,91.34,5802.56,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No,Yes,No,No
+58,81.93,4701.29,Month-to-month,Bank transfer (automatic),Fiber optic,No,Yes,No,No,No
+37,74.9,2785.98,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,No,Yes
+8,53.31,446.77,Month-to-month,Electronic check,DSL,Yes,No,No,No,Yes
+1,23.08,66.91,Two year,Electronic check,DSL,Yes,No,No,No,Yes
+15,58.22,895.03,Month-to-month,Electronic check,DSL,No,No,No,Yes,Yes
+32,59.6,1910.25,One year,Electronic check,DSL,Yes,No,No,No,No
+54,70.88,3840.65,One year,Electronic check,Fiber optic,Yes,No,Yes,Yes,No
+33,60.49,1974.01,One year,Credit card (automatic),Fiber optic,No,No,Yes,No,No
+2,38.51,65.39,Two year,Credit card (automatic),DSL,Yes,No,No,No,Yes
+16,75.43,1166.86,Month-to-month,Electronic check,Fiber optic,No,No,No,No,Yes
+71,84.79,6064.83,Two year,Mailed check,Fiber optic,Yes,No,Yes,No,No
+72,35.49,2568.55,One year,Mailed check,No,No,No,No,No,No
+28,24.21,650.3,One year,Mailed check,No,No,No,Yes,Yes,No
+58,64.1,3726.18,One year,Mailed check,DSL,Yes,No,Yes,No,No
+52,62.43,3281.38,Two year,Electronic check,Fiber optic,No,Yes,No,Yes,No
+68,71.8,4911.95,Two year,Credit card (automatic),DSL,Yes,No,Yes,No,No
+64,95.08,6057.05,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,No
+46,54.8,2426.99,Two year,,Fiber optic,No,No,No,No,No
+29,58.58,1710.55,One year,Bank transfer (automatic),Fiber optic,No,Yes,No,No,Yes
+46,45.7,2075.72,Month-to-month,Mailed check,No,No,Yes,Yes,Yes,No
+23,25.68,609.29,Two year,Electronic check,No,Yes,Yes,No,No,Yes
+26,58.35,1545.54,Month-to-month,Electronic check,DSL,Yes,No,Yes,Yes,Yes
+44,73.53,3268.53,One year,Bank transfer (automatic),Fiber optic,Yes,No,No,No,No
+42,57.07,2449.25,Month-to-month,Electronic check,DSL,No,No,Yes,No,Yes
+42,59.7,2544.47,Month-to-month,Credit card (automatic),Fiber optic,No,No,No,No,No
+28,18.0,556.49,Two year,Mailed check,No,No,Yes,No,Yes,No
+30,68.33,2091.28,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,No
+1,60.52,104.5,Month-to-month,,Fiber optic,Yes,Yes,Yes,No,Yes
+44,64.42,2833.39,Month-to-month,Credit card (automatic),DSL,No,No,Yes,Yes,No
+42,71.92,2982.01,Month-to-month,Electronic check,Fiber optic,No,Yes,No,No,Yes
+68,53.83,3735.14,Two year,Electronic check,DSL,Yes,No,No,Yes,No
+37,57.57,2132.1,Two year,Electronic check,Fiber optic,Yes,Yes,No,Yes,Yes
+34,56.61,1961.47,Month-to-month,Bank transfer (automatic),DSL,Yes,No,No,No,Yes
+5,46.92,218.11,One year,Credit card (automatic),Fiber optic,Yes,No,Yes,Yes,No
+15,59.67,923.91,Month-to-month,Electronic check,Fiber optic,No,No,No,Yes,No
+25,66.38,1586.26,One year,Credit card (automatic),Fiber optic,Yes,Yes,Yes,No,Yes
+28,67.66,1882.25,Month-to-month,Electronic check,Fiber optic,Yes,No,No,No,Yes
+27,58.0,1563.17,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,Yes,Yes
+29,70.78,2066.49,Month-to-month,Electronic check,Fiber optic,Yes,No,No,Yes,No
+56,73.55,4151.15,One year,Mailed check,Fiber optic,No,No,Yes,No,No
+10,51.57,482.92,Month-to-month,Bank transfer (automatic),DSL,Yes,No,Yes,No,No
+24,78.1,1894.3,Month-to-month,Mailed check,Fiber optic,Yes,No,Yes,No,Yes
+12,,384.63,Two year,Electronic check,DSL,Yes,No,No,No,No
+23,40.55,1003.11,One year,Credit card (automatic),DSL,No,No,No,No,No
+50,,3798.43,Month-to-month,Credit card (automatic),Fiber optic,No,No,Yes,No,Yes
+4,24.94,85.99,Two year,Mailed check,DSL,Yes,No,Yes,No,Yes
+25,52.84,1282.97,Two year,Bank transfer (automatic),Fiber optic,No,Yes,Yes,Yes,No
+2,72.3,199.47,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,Yes
+69,73.93,5123.47,One year,Electronic check,Fiber optic,Yes,No,No,Yes,No
+53,71.09,,Month-to-month,Credit card (automatic),DSL,Yes,No,No,No,No
+18,30.73,504.48,One year,Electronic check,DSL,No,No,No,No,No
+15,41.49,594.48,Month-to-month,Bank transfer (automatic),DSL,No,No,Yes,No,Yes
+8,18.0,162.94,One year,Electronic check,No,Yes,No,Yes,Yes,No
+35,77.05,2707.37,Month-to-month,Electronic check,Fiber optic,Yes,Yes,No,No,Yes
+55,53.32,2874.02,Month-to-month,Mailed check,No,Yes,No,No,No,Yes
+43,48.49,2104.21,Two year,Mailed check,DSL,Yes,No,Yes,Yes,No
+64,49.91,3147.19,Month-to-month,Credit card (automatic),No,Yes,No,No,No,No
+25,23.99,640.48,Two year,Credit card (automatic),No,Yes,Yes,Yes,No,Yes
+21,21.46,456.93,Two year,Electronic check,No,No,No,Yes,No,No
+35,51.1,1774.62,Two year,Electronic check,Fiber optic,Yes,No,Yes,No,No
+15,48.12,751.49,Month-to-month,Mailed check,DSL,No,No,No,No,Yes
+71,64.21,4569.31,Two year,Mailed check,DSL,Yes,No,No,Yes,No
+14,49.61,734.24,Month-to-month,Mailed check,DSL,Yes,No,No,No,No
+35,78.8,2760.38,Month-to-month,Credit card (automatic),Fiber optic,Yes,No,No,Yes,Yes
+38,18.0,688.16,Two year,Bank transfer (automatic),No,No,No,No,No,Yes

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Churn Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="page-fade">
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <div class="layout">
+    <aside class="sidebar glass-card">
+      <h2 class="brand">ChurnAI</h2>
+      <nav>
+        <a href="{{ url_for('index') }}" class="nav-item">Home</a>
+        <a href="{{ url_for('predict_page') }}" class="nav-item">Predict</a>
+        <a href="{{ url_for('dashboard') }}" class="nav-item active">Dashboard</a>
+      </nav>
+      <button id="themeToggle" class="toggle-btn" aria-label="Toggle dark mode">Toggle Theme</button>
+    </aside>
+
+    <main class="content">
+      <section class="glass-card page-header">
+        <h1>Analytics Dashboard</h1>
+        <p>Explore churn patterns and feature influence from the trained model.</p>
+      </section>
+
+      <section class="charts-grid">
+        <article class="glass-card chart-card">
+          <h3>Churn Distribution</h3>
+          <canvas id="churnPie"></canvas>
+        </article>
+
+        <article class="glass-card chart-card">
+          <h3>Feature Importance</h3>
+          <canvas id="importanceBar"></canvas>
+        </article>
+
+        <article class="glass-card chart-card chart-card-wide">
+          <h3>Monthly Charges vs Churn Rate</h3>
+          <canvas id="chargesLine"></canvas>
+        </article>
+      </section>
+
+      <section id="metricsPanel" class="glass-card metrics-panel"></section>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
